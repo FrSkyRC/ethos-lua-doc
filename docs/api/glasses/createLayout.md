@@ -76,4 +76,4 @@ end
     })
     ```
 
-    <small>[src/rfsuite/widgets/activelook.lua:269](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/activelook.lua#L269-L279)</small>
+    <small>[src/rfsuite/widgets/activelook.lua:306](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/widgets/activelook.lua#L306-L316)</small>

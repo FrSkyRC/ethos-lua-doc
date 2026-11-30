@@ -13,7 +13,7 @@ title: simulator.touch
 Simulate a touch event.
 
 ```lua
-simulator.touch(x, y)
+simulator.touch(x, y[, duration])
 ```
 
 ## Parameters
@@ -22,7 +22,15 @@ simulator.touch(x, y)
 | --- | --- | --- | --- |
 | `x` | integer | yes |  |
 | `y` | integer | yes |  |
+| `duration` | number | optional (default `0.02`) | in seconds, from 1 s a long press, since 26.2.0 |
 
 ## Returns
 
 Nothing.
+
+## Examples
+
+```lua title="From the official Ethos documentation"
+simulator.touch(400, 240)    -- short press
+simulator.touch(400, 240, 1) -- long press
+```

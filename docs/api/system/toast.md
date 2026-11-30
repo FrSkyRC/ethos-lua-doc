@@ -35,3 +35,18 @@ system.toast("Saved")
 system.toast("Battery low", lcd.RGB(255, 0, 0), 5000)
 system.toast("No GPS fix", lcd.themeColor(THEME_ERROR_COLOR))
 ```
+
+## Real-world usage
+
+<div class="api-usage">Called 1 times across 1 open-source Ethos Lua project. A few short excerpts:</div>
+
+=== "Example 1"
+
+    ```lua
+    if system.toast ~= nil then
+      writeDialog:close()
+      writeDialog = nil
+      system.toast(STR("SaveSuccessfully"))
+    ```
+
+    <small>[lua/frsky/XAct/basic.lua:74](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/bffefbfd7ed3589ee51cee80750e5eab4d2e2466/lua/frsky/XAct/basic.lua#L74-L77)</small>

@@ -60,4 +60,4 @@ local logFile = "LOGS:/mytool/" .. safe .. ".csv"
     displayValue = session.craftName or (model and model.name and model.name()) or nil
     ```
 
-    <small>[src/rfsuite/widgets/dashboard/themes/danielrc/common.lua:425](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard/themes/danielrc/common.lua#L425-L425)</small>
+    <small>[src/rfsuite/widgets/dashboard/themes/danielrc/common.lua:425](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/widgets/dashboard/themes/danielrc/common.lua#L425-L425)</small>

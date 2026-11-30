@@ -46,7 +46,7 @@ end
 
 ## Real-world usage
 
-<div class="api-usage">Called 54 times across 6 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 89 times across 6 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -63,13 +63,13 @@ end
     lcd.drawFilledCircle(p.x, p.y, r)
     ```
 
-    <small>[src/wfsuite/app/curves_visual.lua:102](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/app/curves_visual.lua#L102-L103)</small>
+    <small>[src/wfsuite/app/curves_visual.lua:102](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/87651f96568882d175e1ec08b107b1e4e6a20478/src/wfsuite/app/curves_visual.lua#L102-L103)</small>
 
 === "Example 3"
 
     ```lua
-    if lcd.drawFilledCircle then
-        lcd.drawFilledCircle(cx, cy, radius)
+    lcd.color(c)
+    lcd.drawFilledCircle(cx, cy, floor(vh * 0.38))
     ```
 
-    <small>[src/ofs3/widgets/dashboard/lib/loaders.lua:99](https://github.com/robthomson/omp-ofs3-dashboard/blob/2970572ba2b0a4b47d3789f6cd29c6acdc9b231d/src/ofs3/widgets/dashboard/lib/loaders.lua#L99-L100)</small>
+    <small>[src/rfsuite/app/setup_wizard_art.lua:925](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/app/setup_wizard_art.lua#L925-L926)</small>

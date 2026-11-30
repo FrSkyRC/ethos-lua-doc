@@ -16,13 +16,13 @@ Load a mask from a file. Allowed formats are BMP / JPG / PNG, 8-bit/color, RGB.
 local maskHandle = lcd.loadMask(path[, lazy])
 ```
 
-Accepted image formats:
+Exhaustive list of accepted image formats (same as lcd.loadBitmap()):
 
-- **BMP** (the file extension must be `.bmp`): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA), 4-bit/pixel grayscale (16-level palette). Not supported: 1-bit, 8-bit (paletted), 24-bit and compressed (RLE) BMP.
-- **PNG**: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced).
-- **JPEG**: baseline and progressive. Not supported: arithmetic coding, 12-bit and lossless JPEG.
+- BMP (file extension must be ".bmp"): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA), 4-bit/pixel grayscale (16 levels palette). Not supported: 1-bit, 8-bit (paletted) and 24-bit BMP, compressed (RLE) BMP
+- PNG: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced)
+- JPEG: baseline and progressive. Not supported: arithmetic coding, 12-bit, lossless JPEG
 
-Any other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported and loading fails. A file whose extension is not `.bmp` is detected by its content (PNG or JPEG). Dimensions are limited to 65535 pixels, and the mask must fit in the RAM available for Lua bitmaps.
+Any other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported, and loading fails. Files whose extension is not ".bmp" are detected by content (PNG or JPEG). Image dimensions are limited to 65535 pixels, and the mask must fit in the RAM available for Lua bitmaps
 
 ## Parameters
 
@@ -66,7 +66,7 @@ Loading is lazy by default (`lazy = true`): the image is decoded on first draw. 
 
 ## Real-world usage
 
-<div class="api-usage">Called 252 times across 6 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 270 times across 6 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -74,7 +74,7 @@ Loading is lazy by default (`lazy = true`): the image is decoded on first draw. 
     local icon = lcd.loadMask("srx.png")
     ```
 
-    <small>[lua/frsky/SR6MiniE_Cali/main.lua:113](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/7cab00b5ee95e761965c58ddec2d2b113fedde64/lua/frsky/SR6MiniE_Cali/main.lua#L113-L113)</small>
+    <small>[lua/frsky/SR6MiniE_Cali/main.lua:117](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/bffefbfd7ed3589ee51cee80750e5eab4d2e2466/lua/frsky/SR6MiniE_Cali/main.lua#L117-L117)</small>
 
 === "Example 2"
 
@@ -82,7 +82,7 @@ Loading is lazy by default (`lazy = true`): the image is decoded on first draw. 
     local folderIcon = lcd.loadMask("app/gfx/logs_folder.png")
     ```
 
-    <small>[src/rfsuite/app/pages/logs.lua:15](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/logs.lua#L15-L15)</small>
+    <small>[src/rfsuite/app/pages/logs.lua:16](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/app/pages/logs.lua#L16-L16)</small>
 
 === "Example 3"
 

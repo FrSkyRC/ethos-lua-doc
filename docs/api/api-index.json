@@ -246,7 +246,7 @@
  },
  {
   "name": "form.openWaitDialog",
-  "signature": "form.openWaitDialog(title, message[, progress, wakeup, close])",
+  "signature": "form.openWaitDialog(title, message[, progress[, closeLabel, wakeup, close]])",
   "brief": "Open a wait dialog.",
   "since": "1.5.10",
   "url": "form/openWaitDialog/"
@@ -327,6 +327,13 @@
   "brief": "Get / Set the current font.",
   "since": "1.1.0",
   "url": "lcd/font/"
+ },
+ {
+  "name": "lcd.antialias",
+  "signature": "local antialias = lcd.antialias(antialias)",
+  "brief": "Get / Set the current antialiasing setting.",
+  "since": "1.1.0",
+  "url": "lcd/antialias/"
  },
  {
   "name": "lcd.pen",
@@ -666,7 +673,7 @@
  },
  {
   "name": "simulator.touch",
-  "signature": "simulator.touch(x, y)",
+  "signature": "simulator.touch(x, y[, duration])",
   "brief": "Simulate a touch event.",
   "since": "1.5.0",
   "url": "simulator/touch/"
@@ -674,7 +681,7 @@
  {
   "name": "simulator.swipe",
   "signature": "simulator.swipe(x1, y1, x2, y2)",
-  "brief": "Simulate a finger slide on the touchscreen",
+  "brief": "Simulate a finger slide on the touchscreen.",
   "since": "26.2.0",
   "url": "simulator/swipe/"
  },
@@ -707,9 +714,16 @@
   "url": "simulator/loadModel/"
  },
  {
+  "name": "simulator.press",
+  "signature": "simulator.press(name[, duration])",
+  "brief": "Simulate a key, trim or function switch press, by its name.",
+  "since": "26.2.0",
+  "url": "simulator/press/"
+ },
+ {
   "name": "simulator.pressKey",
   "signature": "simulator.pressKey(key[, duration])",
-  "brief": "Simulate a key press.",
+  "brief": "Simulate a key press, by its index (see simulator.press() to press it by its name)",
   "since": "1.5.0",
   "url": "simulator/pressKey/"
  },
@@ -877,7 +891,7 @@
  {
   "name": "system.getInstructionsUsage",
   "signature": "local usage = system.getInstructionsUsage()",
-  "brief": "Return the percentage of Lua instructions already used in the current script execution cycle.",
+  "brief": "Return the percentage of the budget already used in the current script execution cycle.",
   "since": "26.2.0",
   "url": "system/getInstructionsUsage/"
  },
@@ -968,7 +982,7 @@
  {
   "name": "system.registerWizardPage",
   "signature": "system.registerWizardPage(params)",
-  "brief": "Register a page in the model wizard",
+  "brief": "Register a page in the model wizard.",
   "since": "1.6.5",
   "url": "system/registerWizardPage/"
  },

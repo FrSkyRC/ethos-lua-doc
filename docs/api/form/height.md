@@ -37,7 +37,7 @@ print(form.height())
 
 ## Real-world usage
 
-<div class="api-usage">Called 58 times across 9 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 61 times across 9 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -53,12 +53,12 @@ print(form.height())
     local preCountHeight = form.height()
     ```
 
-    <small>[src/wfsuite/app/pages/curves.lua:376](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/app/pages/curves.lua#L376-L376)</small>
+    <small>[src/wfsuite/app/pages/curves.lua:376](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/87651f96568882d175e1ec08b107b1e4e6a20478/src/wfsuite/app/pages/curves.lua#L376-L376)</small>
 
 === "Example 3"
 
     ```lua
-    if lc == 0 then y = form.height() + (dashx.preferences.general.iconsize == 2 and dashx.app.radio.buttonPadding or dashx.app.radio.buttonPaddingSmall) end
+    local x, y = 0, form.height() + tilePadding
     ```
 
-    <small>[src/dashx/app/modules/logs/logs_logs.lua:143](https://github.com/robthomson/dashx-ethos/blob/6dcae492715da80d210cb4c6b16c3881c9791e2a/src/dashx/app/modules/logs/logs_logs.lua#L143-L143)</small>
+    <small>[src/rfsuite/app/menu_container.lua:352](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/app/menu_container.lua#L352-L352)</small>

@@ -43,7 +43,7 @@ local sensor = crsf.getSensor()
     end
     ```
 
-    <small>[src/rfsuite/tasks/msp/transport_crsf.lua:22](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/tasks/msp/transport_crsf.lua#L22-L25)</small>
+    <small>[src/rfsuite/tasks/msp/transport_crsf.lua:22](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/tasks/msp/transport_crsf.lua#L22-L25)</small>
 
 === "Example 2"
 
@@ -81,4 +81,4 @@ local sensor = crsf.getSensor()
     end
     ```
 
-    <small>[src/wfsuite/lib/elrslink_task.lua:243](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/lib/elrslink_task.lua#L243-L254)</small>
+    <small>[src/wfsuite/lib/elrslink_task.lua:243](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/87651f96568882d175e1ec08b107b1e4e6a20478/src/wfsuite/lib/elrslink_task.lua#L243-L254)</small>

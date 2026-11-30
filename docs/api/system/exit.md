@@ -16,6 +16,8 @@ Exit the current script.
 system.exit()
 ```
 
+Since 26.2.0, the page of a system tool or a device config is closed as with the back arrow (without the EVT_CLOSE event), the other scripts close all the pages opened from the home screen.
+
 ## Parameters
 
 None.
@@ -33,6 +35,20 @@ form.addButton(line, nil, { text = "Done", press = function() system.exit() end 
 
 In a widget's `configure` form, `system.exit()` leaves the configuration page, as FrSky's gauge example does with an *Exit configuration* button.
 
+```lua title="From the official Ethos documentation"
+-- in the event handler of a tool, a confirmation before closing
+local function event(widget, category, value, x, y)
+  if category == EVT_CLOSE and unsaved then
+    form.openDialog({title = "Unsaved changes", message = "Quit without saving?", buttons = {
+      {label = "Quit", action = function() system.exit() return true end},
+      {label = "Cancel", action = function() return true end},
+    }})
+    return true -- the page stays open
+  end
+  return false
+end
+```
+
 ## Used in
 
 - [bluetooth](../../examples/official/bluetooth.md)
@@ -40,7 +56,7 @@ In a widget's `configure` form, `system.exit()` leaves the configuration page, a
 
 ## Real-world usage
 
-<div class="api-usage">Called 8 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 9 times across 6 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -56,6 +72,21 @@ In a widget's `configure` form, `system.exit()` leaves the configuration page, a
 === "Example 2"
 
     ```lua
+    local function wakeup(data)
+      if exitRequested then
+        exitRequested = false
+        system.exit()
+        return
+      end
+      ConfigWakeup(data)
+    end
+    ```
+
+    <small>[lua/frsky/XAct/basic.lua:160](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/bffefbfd7ed3589ee51cee80750e5eab4d2e2466/lua/frsky/XAct/basic.lua#L160-L167)</small>
+
+=== "Example 3"
+
+    ```lua
     local function goBack()
       if menuGuard and menuGuard.close then menuGuard.close() end
       local hadFrame, parentScreen = nav.pop()
@@ -67,22 +98,4 @@ In a widget's `configure` form, `system.exit()` leaves the configuration page, a
     end
     ```
 
-    <small>[src/rfsuite/app/menu_container.lua:165](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/menu_container.lua#L165-L173)</small>
-
-=== "Example 3"
-
-    ```lua
-    local function flushExit()
-        if not tool.exitRequested then
-            return false
-        end
-    
-        tool.exitRequested = false
-        if system.exit then
-            system.exit()
-        end
-        return true
-    end
-    ```
-
-    <small>[src/ofs3/tools/logs.lua:321](https://github.com/robthomson/omp-ofs3-dashboard/blob/2970572ba2b0a4b47d3789f6cd29c6acdc9b231d/src/ofs3/tools/logs.lua#L321-L331)</small>
+    <small>[src/wfsuite/app/menu_container.lua:164](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/87651f96568882d175e1ec08b107b1e4e6a20478/src/wfsuite/app/menu_container.lua#L164-L172)</small>

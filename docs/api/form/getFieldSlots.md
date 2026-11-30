@@ -42,7 +42,7 @@ form.getFieldSlots(line, {100, 0, "slot3"})
 
 ## Real-world usage
 
-<div class="api-usage">Called 79 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 83 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -50,21 +50,22 @@ form.getFieldSlots(line, {100, 0, "slot3"})
     local slots = form.getFieldSlots(line, fieldLabels)
     ```
 
-    <small>[lua/frsky/RB25_S/stab/stab.lua:362](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/7cab00b5ee95e761965c58ddec2d2b113fedde64/lua/frsky/RB25_S/stab/stab.lua#L362-L362)</small>
+    <small>[lua/frsky/RB25_S/stab/stab.lua:381](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/bffefbfd7ed3589ee51cee80750e5eab4d2e2466/lua/frsky/RB25_S/stab/stab.lua#L381-L381)</small>
 
 === "Example 2"
-
-    ```lua
-    local slots = form.getFieldSlots(line, {0, SLOT_HINT, SLOT_HINT, SLOT_HINT, SLOT_HINT})
-    ```
-
-    <small>[src/rfsuite/app/header.lua:255](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/header.lua#L255-L255)</small>
-
-=== "Example 3"
 
     ```lua
     local line = form.addLine("")
     local slot = form.getFieldSlots(line, {0})[1]
     ```
 
-    <small>[src/wfsuite/app/pages/alignment.lua:60](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/app/pages/alignment.lua#L60-L61)</small>
+    <small>[src/rfsuite/app/pages/alignment.lua:60](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/app/pages/alignment.lua#L60-L61)</small>
+
+=== "Example 3"
+
+    ```lua
+    local line = form.addLine(title)
+    local rowSlot = form.getFieldSlots(line, {0})[1]
+    ```
+
+    <small>[src/wfsuite/app/pages/ports.lua:649](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/87651f96568882d175e1ec08b107b1e4e6a20478/src/wfsuite/app/pages/ports.lua#L649-L650)</small>

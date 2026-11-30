@@ -37,7 +37,7 @@ Nothing.
 
 ## Real-world usage
 
-<div class="api-usage">Called 33 times across 8 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 51 times across 8 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -53,7 +53,7 @@ Nothing.
     lcd.drawFilledTriangle(p1x, p1y, p2x, p2y, p3x, p3y)
     ```
 
-    <small>[src/rfsuite/widgets/dashboard/objects/navigation/ah.lua:172](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard/objects/navigation/ah.lua#L172-L172)</small>
+    <small>[src/rfsuite/widgets/dashboard/objects/navigation/ah.lua:172](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/widgets/dashboard/objects/navigation/ah.lua#L172-L172)</small>
 
 === "Example 3"
 

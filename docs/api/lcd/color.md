@@ -56,23 +56,23 @@ The current color applies to every following `lcd.draw*` call **and** to masks d
 
 ## Real-world usage
 
-<div class="api-usage">Called 601 times across 11 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 787 times across 11 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
+
+    ```lua
+    lcd.color(c)
+    ```
+
+    <small>[src/rfsuite/app/setup_wizard_art.lua:925](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/app/setup_wizard_art.lua#L925-L925)</small>
+
+=== "Example 2"
 
     ```lua
     lcd.color(bg)
     ```
 
-    <small>[src/rfsuite/app/alignment_visual.lua:183](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/alignment_visual.lua#L183-L183)</small>
-
-=== "Example 2"
-
-    ```lua
-    lcd.color(grid)
-    ```
-
-    <small>[src/wfsuite/app/alignment_visual.lua:219](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/app/alignment_visual.lua#L219-L219)</small>
+    <small>[src/wfsuite/app/alignment_visual.lua:55](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/87651f96568882d175e1ec08b107b1e4e6a20478/src/wfsuite/app/alignment_visual.lua#L55-L55)</small>
 
 === "Example 3"
 

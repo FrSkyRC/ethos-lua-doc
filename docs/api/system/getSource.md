@@ -79,7 +79,7 @@ system.getSource({category=CATEGORY_FUNCTION_SWITCH, member=5})
 
 ## Real-world usage
 
-<div class="api-usage">Called 104 times across 9 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 108 times across 9 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 

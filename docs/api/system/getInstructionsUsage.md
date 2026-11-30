@@ -10,11 +10,13 @@ title: system.getInstructionsUsage
 
 <div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
 
-Return the percentage of Lua instructions already used in the current script execution cycle.
+Return the percentage of the budget already used in the current script execution cycle.
 
 ```lua
 local usage = system.getInstructionsUsage()
 ```
+
+In a callback which can not yield (paint, ...) the budget is a number of Lua instructions. In a callback which can yield (wakeup, ...) it is the execution time: the script is suspended when it has been running for too long, and this function returns the percentage of that time already elapsed.
 
 ## Parameters
 
@@ -22,7 +24,7 @@ None.
 
 ## Returns
 
-usage (integer): 0 to 100, the script is aborted when reaching 100
+usage (integer): 0 to 100, the script is aborted (instructions) or suspended (time) when reaching 100
 
 ## Examples
 

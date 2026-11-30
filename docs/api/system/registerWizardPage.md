@@ -10,7 +10,7 @@ title: system.registerWizardPage
 
 <div class="api-badges"><span class="api-badge api-badge--since">since 1.6.5</span></div>
 
-Register a page in the model wizard
+Register a page in the model wizard.
 
 ```lua
 system.registerWizardPage(params)

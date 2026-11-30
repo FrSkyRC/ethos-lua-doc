@@ -80,4 +80,4 @@ form.addSwitchField(line, nil, function() return switch end, function(newValue) 
       end)
     ```
 
-    <small>[src/rfsuite/app/pages/settings_activelook_settings.lua:36](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/settings_activelook_settings.lua#L36-L42)</small>
+    <small>[src/rfsuite/app/pages/settings_activelook_settings.lua:73](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/app/pages/settings_activelook_settings.lua#L73-L79)</small>

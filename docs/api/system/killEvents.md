@@ -43,9 +43,17 @@ Real projects also kill touch sequences after acting on a touch (`system.killEve
 
 ## Real-world usage
 
-<div class="api-usage">Called 41 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 43 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
+
+    ```lua
+    system.killEvents(value)
+    ```
+
+    <small>[src/rfsuite/widgets/dashboard.lua:1497](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/widgets/dashboard.lua#L1497-L1497)</small>
+
+=== "Example 2"
 
     ```lua
     system.killEvents(KEY_ENTER_BREAK)
@@ -53,7 +61,7 @@ Real projects also kill touch sequences after acting on a touch (`system.killEve
 
     <small>[src/dashx/app/app.lua:440](https://github.com/robthomson/dashx-ethos/blob/6dcae492715da80d210cb4c6b16c3881c9791e2a/src/dashx/app/app.lua#L440-L440)</small>
 
-=== "Example 2"
+=== "Example 3"
 
     ```lua
     if system.killEvents then
@@ -61,14 +69,3 @@ Real projects also kill touch sequences after acting on a touch (`system.killEve
     ```
 
     <small>[src/ofs3/widgets/dashboard/lib/logviewer.lua:911](https://github.com/robthomson/omp-ofs3-dashboard/blob/2970572ba2b0a4b47d3789f6cd29c6acdc9b231d/src/ofs3/widgets/dashboard/lib/logviewer.lua#L911-L912)</small>
-
-=== "Example 3"
-
-    ```lua
-    if opts.setEventHandler then
-      opts.setEventHandler(function(category, value)
-        if value == KEY_ENTER_LONG then
-          system.killEvents(KEY_ENTER_BREAK)
-    ```
-
-    <small>[src/rfsuite/app/pages/ports.lua:574](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/ports.lua#L574-L577)</small>

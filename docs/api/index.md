@@ -8,7 +8,7 @@ title: API reference
 
 # API reference
 
-<div class="api-source">Generated from <code>lua-doc.zip</code> (nightly26, fetched 2026-10-09, sha256 <code>42165986832d</code>).</div>
+<div class="api-source">Generated from <code>lua-doc.zip</code> (26.2.0, fetched 2026-11-30, sha256 <code>b5c2654dd864</code>).</div>
 
 ## Namespaces
 
@@ -20,11 +20,11 @@ Global tables of functions, called with a dot: `lcd.drawText(...)`.
 | [`crsf`](crsf/index.md) | 1 | 1.6.0 |
 | [`form`](form/index.md) | 32 | 1.1.0 |
 | [`glasses`](glasses/index.md) | 4 | 26.1.0 |
-| [`lcd`](lcd/index.md) | 37 | 1.1.0 |
+| [`lcd`](lcd/index.md) | 38 | 1.1.0 |
 | [`model`](model/index.md) | 16 | 1.1.0 |
 | [`multimodule`](multimodule/index.md) | 1 | 1.6.0 |
 | [`serial`](serial/index.md) | 1 | 1.1.0 |
-| [`simulator`](simulator/index.md) | 23 | 1.5.0 |
+| [`simulator`](simulator/index.md) | 24 | 1.5.0 |
 | [`sport`](sport/index.md) | 1 | 1.1.0 |
 | [`storage`](storage/index.md) | 2 | 1.1.0 |
 | [`system`](system/index.md) | 39 | 1.1.0 |
@@ -56,11 +56,11 @@ Values returned by API calls, with methods called using a colon: `source:value()
 | [`TimeEditLib`](objects/TimeEditLib/index.md) | 1 |  |
 | [`Timer`](objects/Timer/index.md) | 15 |  |
 
-Handle types with no methods of their own (passed between calls): `Dialog`, `FormLine`, `LuaBitmapBase`, `LuaButton`, `LuaCrsfSensor`, `LuaFunctionRef`, `LuaMultimoduleSensor`, `WaitDialog`.
+Handle types with no methods of their own (passed between calls): `Dialog`, `FormLine`, `LuaBitmapBase`, `LuaCrsfSensor`, `LuaFunctionRef`, `LuaMultimoduleSensor`, `WaitDialog`.
 
 ## Constants
 
-[205 global constants](constants.md): fonts, theme colors, source categories, units, events and more.
+[207 global constants](constants.md): fonts, theme colors, source categories, units, events and more.
 
 ## Most used
 
@@ -68,30 +68,31 @@ The calls that real scripts use most, counted across the open-source projects li
 
 | Function | Calls | Projects |
 | --- | --- | --- |
-| [`form.addLine()`](form/addLine.md) | 667 | 11 |
-| [`lcd.RGB()`](lcd/RGB.md) | 637 | 11 |
-| [`lcd.color()`](lcd/color.md) | 601 | 11 |
-| [`lcd.drawText()`](lcd/drawText.md) | 409 | 13 |
-| [`lcd.drawFilledRectangle()`](lcd/drawFilledRectangle.md) | 354 | 12 |
-| [`lcd.font()`](lcd/font.md) | 323 | 11 |
-| [`lcd.getTextSize()`](lcd/getTextSize.md) | 259 | 10 |
-| [`lcd.loadMask()`](lcd/loadMask.md) | 252 | 6 |
-| [`lcd.getWindowSize()`](lcd/getWindowSize.md) | 231 | 13 |
-| [`form.addNumberField()`](form/addNumberField.md) | 229 | 6 |
-| [`form.clear()`](form/clear.md) | 227 | 9 |
-| [`form.addStaticText()`](form/addStaticText.md) | 219 | 10 |
-| [`form.addChoiceField()`](form/addChoiceField.md) | 188 | 9 |
-| [`lcd.invalidate()`](lcd/invalidate.md) | 153 | 13 |
-| [`lcd.drawLine()`](lcd/drawLine.md) | 133 | 9 |
+| [`lcd.color()`](lcd/color.md) | 787 | 11 |
+| [`form.addLine()`](form/addLine.md) | 671 | 11 |
+| [`lcd.RGB()`](lcd/RGB.md) | 651 | 11 |
+| [`lcd.drawText()`](lcd/drawText.md) | 484 | 13 |
+| [`lcd.drawFilledRectangle()`](lcd/drawFilledRectangle.md) | 423 | 11 |
+| [`lcd.font()`](lcd/font.md) | 414 | 10 |
+| [`lcd.getTextSize()`](lcd/getTextSize.md) | 361 | 10 |
+| [`lcd.loadMask()`](lcd/loadMask.md) | 270 | 6 |
+| [`lcd.getWindowSize()`](lcd/getWindowSize.md) | 267 | 13 |
+| [`form.addNumberField()`](form/addNumberField.md) | 234 | 6 |
+| [`form.clear()`](form/clear.md) | 231 | 9 |
+| [`form.addStaticText()`](form/addStaticText.md) | 227 | 10 |
+| [`form.addChoiceField()`](form/addChoiceField.md) | 195 | 9 |
+| [`lcd.invalidate()`](lcd/invalidate.md) | 161 | 13 |
+| [`form.openDialog()`](form/openDialog.md) | 160 | 6 |
 
 ## What's new
 
 Added in **26.2.0**:
 
 - [`form.addModelChoice()`](form/addModelChoice.md): Add a model choice field to the current form, it opens the models list on press.
-- [`simulator.swipe()`](simulator/swipe.md): Simulate a finger slide on the touchscreen
+- [`simulator.swipe()`](simulator/swipe.md): Simulate a finger slide on the touchscreen.
+- [`simulator.press()`](simulator/press.md): Simulate a key, trim or function switch press, by its name.
 - [`simulator.injectCrsfFrame()`](simulator/injectCrsfFrame.md): Simulate CRSF telemetry received from the external module. The length and the CRC are computed.
-- [`system.getInstructionsUsage()`](system/getInstructionsUsage.md): Return the percentage of Lua instructions already used in the current script execution cycle.
+- [`system.getInstructionsUsage()`](system/getInstructionsUsage.md): Return the percentage of the budget already used in the current script execution cycle.
 - [`system.registerWizard()`](system/registerWizard.md): Register a model category in the model wizard, shown on its first page with the built-in model types (Plane, Glider...). When it is chosen, the wizard shows its pages, then the model name page. Its models are of the "Other" type.
 - [`system.registerGlasses()`](system/registerGlasses.md): Register the ActiveLook glasses support (shows the Model / Glasses page)
 - [`system.registerSensor()`](system/registerSensor.md): Register an S.Port sensor definition, so that it gets recognized (name, unit, decimals, protocol min/max) when the sensors Discover finds an appId in this range, instead of falling back to a generic unnamed sensor.

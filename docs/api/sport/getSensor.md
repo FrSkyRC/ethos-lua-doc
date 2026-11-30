@@ -43,15 +43,15 @@ local sensor = sport.getSensor({module=0, band=0, rx=0, physId=0x1B, appId=0x680
 
 ## Real-world usage
 
-<div class="api-usage">Called 16 times across 4 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 15 times across 4 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
     ```lua
-    local sensor = sport.getSensor(0x0c30);
+    sensor = sport.getSensor(appRange)
     ```
 
-    <small>[lua/frsky/SR6MiniE_Cali/main.lua:35](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/7cab00b5ee95e761965c58ddec2d2b113fedde64/lua/frsky/SR6MiniE_Cali/main.lua#L35-L35)</small>
+    <small>[lua/frsky/XAct/basic.lua:102](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/bffefbfd7ed3589ee51cee80750e5eab4d2e2466/lua/frsky/XAct/basic.lua#L102-L102)</small>
 
 === "Example 2"
 
@@ -64,7 +64,7 @@ local sensor = sport.getSensor({module=0, band=0, rx=0, physId=0x1B, appId=0x680
     end
     ```
 
-    <small>[src/rfsuite/tasks/msp/transport_sport.lua:31](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/tasks/msp/transport_sport.lua#L31-L36)</small>
+    <small>[src/rfsuite/tasks/msp/transport_sport.lua:37](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/tasks/msp/transport_sport.lua#L37-L42)</small>
 
 === "Example 3"
 

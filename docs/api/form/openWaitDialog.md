@@ -13,7 +13,7 @@ title: form.openWaitDialog
 Open a wait dialog.
 
 ```lua
-form.openWaitDialog(title, message[, progress, wakeup, close])
+form.openWaitDialog(title, message[, progress[, closeLabel, wakeup, close]])
 ```
 
 ## Parameters
@@ -23,8 +23,9 @@ form.openWaitDialog(title, message[, progress, wakeup, close])
 | `title` | string | yes | the title of the dialog |
 | `message` | string | yes | the message of the dialog |
 | `progress` | boolean | optional (default `true`) | adds a progress bar to the dialog |
+| `closeLabel` | string | optional (default `"Close"`) | the text of the button closing the dialog, since 26.2.0 |
 | `wakeup` | function | yes | handler called on each loop |
-| `close` | function | yes | handler called on close |
+| `close` | function | yes | handler called on close (by the user, not by dialog:close()) |
 
 ## Returns
 
@@ -37,6 +38,7 @@ local dialog = form.openWaitDialog({
   title = "Wait demo",
   message = "This is a first message",
   progress = true,
+  closeLabel = "Cancel",
   wakeup = function() print("Wait Dialog wakeup ...") end,
   close = function() print("Wait Dialog close ...") end
 })

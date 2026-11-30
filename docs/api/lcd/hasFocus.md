@@ -40,7 +40,7 @@ On the home screen a widget only receives key events while it has focus. See [Ev
 
 ## Real-world usage
 
-<div class="api-usage">Called 15 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 17 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -56,7 +56,7 @@ On the home screen a widget only receives key events while it has focus. See [Ev
     if category == EVT_KEY and lcd.hasFocus() then
     ```
 
-    <small>[src/dashx/widgets/dashboard/dashboard.lua:726](https://github.com/robthomson/dashx-ethos/blob/6dcae492715da80d210cb4c6b16c3881c9791e2a/src/dashx/widgets/dashboard/dashboard.lua#L726-L726)</small>
+    <small>[src/rfsuite/widgets/dashboard.lua:1486](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/widgets/dashboard.lua#L1486-L1486)</small>
 
 === "Example 3"
 
@@ -64,4 +64,4 @@ On the home screen a widget only receives key events while it has focus. See [Ev
     if widget.infoPanelVisible and category == EVT_KEY and lcd.hasFocus()
     ```
 
-    <small>[src/rfsuite/widgets/dashboard.lua:1893](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard.lua#L1893-L1893)</small>
+    <small>[src/wfsuite/widgets/dashboard.lua:2178](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/87651f96568882d175e1ec08b107b1e4e6a20478/src/wfsuite/widgets/dashboard.lua#L2178-L2178)</small>

@@ -39,7 +39,7 @@
           "kind": "function",
           "anchor": "abd7bbf7f4b80dcbd38711e99b9917493",
           "brief": "Return the rotated bitmap.",
-          "description": "",
+          "description": "The multiples of 90 degrees are exact, the other angles are interpolated unless lcd.antialias(false) was called",
           "since": "1.5.9",
           "params": [
             {
@@ -56,21 +56,22 @@
         {
           "name": "scale",
           "kind": "function",
-          "anchor": "scale_bitmap",
+          "anchor": "a2f9e819e1f44c9d6f1c4d92e392140b1",
           "brief": "Return the bitmap resized to the given dimensions.",
-          "description": "",
+          "description": "The pixels are interpolated (bilinear) unless lcd.antialias(false) was called, in that case the nearest pixel is used",
           "since": "26.2.0",
           "params": [
             {
               "type": "integer, in pixels",
               "optional": false,
-              "description": "If 0, the aspect ratio is preserved (height must be given)",
+              "description": ". If 0, the aspect ratio is preserved (height must be given)",
               "name": "width"
             },
             {
-              "type": "integer, in pixels",
+              "type": "optional integer, in pixels",
               "optional": true,
-              "description": "If 0 or omitted, the aspect ratio is preserved",
+              "description": ". If 0 or omitted, the aspect ratio is preserved",
+              "default": "0",
               "name": "height"
             }
           ],
@@ -1090,16 +1091,6 @@
       "name": "LuaBitmapBase",
       "kind": "class",
       "file": "classLuaBitmapBase.html",
-      "since": "",
-      "description": "",
-      "examples": [],
-      "bases": [],
-      "members": []
-    },
-    {
-      "name": "LuaButton",
-      "kind": "class",
-      "file": "classLuaButton.html",
       "since": "",
       "description": "",
       "examples": [],
@@ -4566,6 +4557,30 @@
           "notes": []
         },
         {
+          "name": "INTERNAL_MODULE",
+          "kind": "constant",
+          "anchor": "ae5f05762ab2d86c46e146cf2af6beaa4",
+          "brief": "Internal module",
+          "description": "",
+          "since": "",
+          "params": [],
+          "returns": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "name": "EXTERNAL_MODULE",
+          "kind": "constant",
+          "anchor": "a193abd276a94e61e072c9952b560fa37",
+          "brief": "External module",
+          "description": "",
+          "since": "",
+          "params": [],
+          "returns": "",
+          "examples": [],
+          "notes": []
+        },
+        {
           "name": "UNIT_NONE",
           "kind": "constant",
           "anchor": "a786fe450904240f58920255900f05065",
@@ -5934,7 +5949,7 @@
         {
           "name": "addModelChoice",
           "kind": "function",
-          "anchor": "a9edac97a12cad56cc2e9e006c96ebfc5",
+          "anchor": "a1965e0e588402a345d1f39f90e50a39c",
           "brief": "Add a model choice field to the current form, it opens the models list on press.",
           "description": "",
           "since": "26.2.0",
@@ -6499,6 +6514,13 @@
               "name": "progress"
             },
             {
+              "type": "string",
+              "optional": true,
+              "description": "the text of the button closing the dialog, since 26.2.0",
+              "default": "\"Close\"",
+              "name": "closeLabel"
+            },
+            {
               "type": "function",
               "optional": false,
               "description": "handler called on each loop",
@@ -6507,13 +6529,13 @@
             {
               "type": "function",
               "optional": false,
-              "description": "handler called on close",
+              "description": "handler called on close (by the user, not by dialog:close())",
               "name": "close"
             }
           ],
           "returns": "WaitDialog",
           "examples": [
-            "local dialog = form.openWaitDialog({\n  title = \"Wait demo\",\n  message = \"This is a first message\",\n  progress = true,\n  wakeup = function() print(\"Wait Dialog wakeup ...\") end,\n  close = function() print(\"Wait Dialog close ...\") end\n})\ndialog:message(\"This is a second message\")\ndialog:value(50)\ndialog:closeAllowed(false)\ndialog:close()"
+            "local dialog = form.openWaitDialog({\n  title = \"Wait demo\",\n  message = \"This is a first message\",\n  progress = true,\n  closeLabel = \"Cancel\",\n  wakeup = function() print(\"Wait Dialog wakeup ...\") end,\n  close = function() print(\"Wait Dialog close ...\") end\n})\ndialog:message(\"This is a second message\")\ndialog:value(50)\ndialog:closeAllowed(false)\ndialog:close()"
           ],
           "notes": []
         }
@@ -6786,6 +6808,25 @@
             }
           ],
           "returns": "font (integer)",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "name": "antialias",
+          "kind": "function",
+          "anchor": "a52ca7ab168114ab8fbfbdd9d420d2756",
+          "brief": "Get / Set the current antialiasing setting.",
+          "description": "",
+          "since": "1.1.0",
+          "params": [
+            {
+              "type": "boolean",
+              "optional": false,
+              "description": "true to enable antialiasing, false to disable",
+              "name": "antialias"
+            }
+          ],
+          "returns": "antialias (boolean)",
           "examples": [],
           "notes": []
         },
@@ -7277,7 +7318,7 @@
           "kind": "function",
           "anchor": "a6b02a7d0d8fc7994a0eeefc3b9e76c06",
           "brief": "Load a bitmap from a file. Allowed formats are BMP / JPG / PNG. Transparency is supported, but it will use more resources.",
-          "description": "Accepted image formats:\n\n- **BMP** (the file extension must be `.bmp`): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA, transparency supported), 4-bit/pixel grayscale (16-level palette). Not supported: 1-bit, 8-bit (paletted), 24-bit and compressed (RLE) BMP.\n- **PNG**: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced). Transparency (alpha channel) is supported.\n- **JPEG**: baseline and progressive (no transparency). Not supported: arithmetic coding, 12-bit and lossless JPEG.\n\nAny other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported and loading fails. A file whose extension is not `.bmp` is detected by its content (PNG or JPEG). Dimensions are limited to 65535 pixels, and the bitmap must fit in the RAM available for Lua bitmaps.",
+          "description": "Exhaustive list of accepted image formats:\n\n- BMP (file extension must be \".bmp\"): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA, transparency supported), 4-bit/pixel grayscale (16 levels palette). Not supported: 1-bit, 8-bit (paletted) and 24-bit BMP, compressed (RLE) BMP\n- PNG: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced). Transparency (alpha channel) is supported\n- JPEG: baseline and progressive (no transparency). Not supported: arithmetic coding, 12-bit, lossless JPEG\n\nAny other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported, and loading fails. Files whose extension is not \".bmp\" are detected by content (PNG or JPEG). Image dimensions are limited to 65535 pixels, and the bitmap must fit in the RAM available for Lua bitmaps",
           "since": "1.1.0",
           "params": [
             {
@@ -7303,7 +7344,7 @@
           "kind": "function",
           "anchor": "a5886a24280fe651722ce72a4fac0d0f9",
           "brief": "Load a mask from a file. Allowed formats are BMP / JPG / PNG, 8-bit/color, RGB.",
-          "description": "Accepted image formats:\n\n- **BMP** (the file extension must be `.bmp`): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA), 4-bit/pixel grayscale (16-level palette). Not supported: 1-bit, 8-bit (paletted), 24-bit and compressed (RLE) BMP.\n- **PNG**: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced).\n- **JPEG**: baseline and progressive. Not supported: arithmetic coding, 12-bit and lossless JPEG.\n\nAny other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported and loading fails. A file whose extension is not `.bmp` is detected by its content (PNG or JPEG). Dimensions are limited to 65535 pixels, and the mask must fit in the RAM available for Lua bitmaps.",
+          "description": "Exhaustive list of accepted image formats (same as lcd.loadBitmap()):\n\n- BMP (file extension must be \".bmp\"): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA), 4-bit/pixel grayscale (16 levels palette). Not supported: 1-bit, 8-bit (paletted) and 24-bit BMP, compressed (RLE) BMP\n- PNG: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced)\n- JPEG: baseline and progressive. Not supported: arithmetic coding, 12-bit, lossless JPEG\n\nAny other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported, and loading fails. Files whose extension is not \".bmp\" are detected by content (PNG or JPEG). Image dimensions are limited to 65535 pixels, and the mask must fit in the RAM available for Lua bitmaps",
           "since": "1.1.0",
           "params": [
             {
@@ -8045,17 +8086,26 @@
               "optional": false,
               "description": "",
               "name": "y"
+            },
+            {
+              "type": "number",
+              "optional": true,
+              "description": "in seconds, from 1 s a long press, since 26.2.0",
+              "default": "0.02",
+              "name": "duration"
             }
           ],
           "returns": "",
-          "examples": [],
+          "examples": [
+            "simulator.touch(400, 240)    -- short press\nsimulator.touch(400, 240, 1) -- long press"
+          ],
           "notes": []
         },
         {
           "name": "swipe",
           "kind": "function",
           "anchor": "a4b81b493c7d43a9b65f434b1526ac42f",
-          "brief": "Simulate a finger slide on the touchscreen",
+          "brief": "Simulate a finger slide on the touchscreen.",
           "description": "",
           "since": "26.2.0",
           "params": [
@@ -8151,23 +8201,52 @@
           "notes": []
         },
         {
+          "name": "press",
+          "kind": "function",
+          "anchor": "ac0c483de2a60c31391d766b8b78db6e0",
+          "brief": "Simulate a key, trim or function switch press, by its name.",
+          "description": "",
+          "since": "26.2.0",
+          "params": [
+            {
+              "type": "string",
+              "optional": false,
+              "description": "as in the remote control: \"ENTER\", \"RTN\", \"SYS\", \"MDL\", \"DISP\", \"PAGE\", \"UP\", \"DOWN\", \"LEFT\", \"RIGHT\", trims \"T1-\", \"T1+\"... \"T6+\", function switches \"FS1\", \"FS2\"... (those the radio has)",
+              "name": "name"
+            },
+            {
+              "type": "number",
+              "optional": true,
+              "description": "in seconds, from 0.54 s a long press",
+              "default": "0.02",
+              "name": "duration"
+            }
+          ],
+          "returns": "",
+          "examples": [
+            "simulator.press(\"ENTER\")\nsimulator.press(\"RTN\", 1) -- long press\nsimulator.press(\"T1+\")    -- trim\nsimulator.press(\"FS1\")    -- function switch"
+          ],
+          "notes": []
+        },
+        {
           "name": "pressKey",
           "kind": "function",
           "anchor": "a22e86df688e80a01d21670c666330b12",
-          "brief": "Simulate a key press.",
+          "brief": "Simulate a key press, by its index (see simulator.press() to press it by its name)",
           "description": "",
           "since": "1.5.0",
           "params": [
             {
               "type": "integer",
               "optional": false,
-              "description": "",
+              "description": "KEY_xxx",
               "name": "key"
             },
             {
               "type": "number",
               "optional": true,
               "description": "in seconds",
+              "default": "0.02",
               "name": "duration"
             }
           ],
@@ -8652,11 +8731,11 @@
           "name": "getInstructionsUsage",
           "kind": "function",
           "anchor": "a6ae9a82ec36450f1fca09a0e2c9bae18",
-          "brief": "Return the percentage of Lua instructions already used in the current script execution cycle.",
-          "description": "",
+          "brief": "Return the percentage of the budget already used in the current script execution cycle.",
+          "description": "In a callback which can not yield (paint, ...) the budget is a number of Lua instructions. In a callback which can yield (wakeup, ...) it is the execution time: the script is suspended when it has been running for too long, and this function returns the percentage of that time already elapsed.",
           "since": "26.2.0",
           "params": [],
-          "returns": "usage (integer): 0 to 100, the script is aborted when reaching 100",
+          "returns": "usage (integer): 0 to 100, the script is aborted (instructions) or suspended (time) when reaching 100",
           "examples": [
             "local function wakeup()\n  while system.getInstructionsUsage() < 80 do\n    -- process the next chunk of a long task\n  end\nend"
           ],
@@ -8946,7 +9025,7 @@
           "name": "registerWizardPage",
           "kind": "function",
           "anchor": "ae2e7b3d3911a7bcf601712ec5a81f10a",
-          "brief": "Register a page in the model wizard",
+          "brief": "Register a page in the model wizard.",
           "description": "",
           "since": "1.6.5",
           "params": [
@@ -9007,7 +9086,7 @@
             {
               "type": "",
               "optional": false,
-              "description": "table with elements:\n\n- `name` (string or function): tool name\n- `icon` (string): tool icon\n- `create` (function, optional): handler called on widget creation, it will return the widget which is passed later to all functions\n- `wakeup` (function, optional): handler called at each loop\n- `event` (function, optional): handler called when an event is received (event not passed to the parent window if the handler returns True)\n- `paint` (function, optional): paint function\n- `close` (function, optional): handler called on page closed\n- `title` (boolean, optional): title",
+              "description": "table with elements:\n\n- `name` (string or function): tool name\n- `icon` (string): tool icon\n- `create` (function, optional): handler called on widget creation, it will return the widget which is passed later to all functions\n- `wakeup` (function, optional): handler called at each loop\n- `event` (function, optional): handler called when an event is received (event not passed to the parent window if the handler returns True). EVT_CLOSE when the page is about to be closed (back arrow, since 26.2.0 RTN key too): returning True keeps it open\n- `paint` (function, optional): paint function\n- `close` (function, optional): handler called on page closed\n- `title` (boolean, optional): title",
               "name": "params"
             }
           ],
@@ -9166,13 +9245,13 @@
             {
               "type": "",
               "optional": false,
-              "description": "table with elements:\n\n- `manufacturer` (string, optional, 15 chars max): when the definitions of several manufacturers match the same appId, the sensors Discover asks the user which one to use, in a menu showing \"manufacturer - name\". The characteristics of the definition (unit, decimals, limits) are saved with the sensor in the model, which then doesn't need this script anymore\n- `appIdStart` (integer): first S.Port appId this definition matches\n- `appIdEnd` (integer, optional): last S.Port appId this definition matches (defaults to `appIdStart`, ie a single appId)\n- `name` (string or function): sensor name, or a function called with the sensor's appId and returning its name\n- `unit` (integer, optional): sensor unit (UNIT_* constant, defaults to UNIT_NONE)\n- `decimals` (integer, optional): number of decimals (defaults to 0)\n- `min` (number, optional): protocol minimum value, in display units (eg 100.0 with 1 decimal is stored as 1000)\n- `max` (number, optional): protocol maximum value, in display units\n- `userMin` (number, optional): user-editable minimum value, in display units (defaults to `min`)\n- `userMax` (number, optional): user-editable maximum value, in display units (defaults to `max`)\n- `onDiscover` (function, optional): handler called with the newly created sensor's source, when the sensors Discover creates it",
+              "description": "table with elements:\n\n- `manufacturer` (string, 15 chars max, not empty): when several definitions match the same appId (built-in FrSky ones included), the sensors Discover asks the user which one to use, in a menu showing \"manufacturer - name\". The characteristics of the definition (unit, decimals, limits) are saved with the sensor in the model, which then doesn't need this script anymore\n- `appIdStart` (integer): first S.Port appId this definition matches\n- `appIdEnd` (integer, optional): last S.Port appId this definition matches (defaults to `appIdStart`, ie a single appId)\n- `name` (string or function): sensor name, or a function called with the sensor's appId and returning its name\n- `unit` (integer, optional): sensor unit (UNIT_* constant, defaults to UNIT_NONE)\n- `decimals` (integer, optional): number of decimals (defaults to 0)\n- `min` (number, optional): protocol minimum value, in display units (eg 100.0 with 1 decimal is stored as 1000)\n- `max` (number, optional): protocol maximum value, in display units\n- `userMin` (number, optional): user-editable minimum value, in display units (defaults to `min`)\n- `userMax` (number, optional): user-editable maximum value, in display units (defaults to `max`)\n- `onDiscover` (function, optional): handler called with the newly created sensor's source, when the sensors Discover creates it",
               "name": "params"
             }
           ],
           "returns": "",
           "examples": [
-            "system.registerSensor({appIdStart=0x5150, appIdEnd=0x515F, name=\"My sensor\", unit=UNIT_VOLT, decimals=2, min=0, max=42.0})\n\nlocal function cellName(appId)\n  return \"Cell \" .. (appId - 0x5160 + 1)\nend\nsystem.registerSensor({appIdStart=0x5160, appIdEnd=0x516B, name=cellName, unit=UNIT_VOLT, decimals=2})\n\n-- another manufacturer uses 0x5150 too: the Discover will ask which sensor it is\nsystem.registerSensor({manufacturer=\"ACME\", appIdStart=0x5150, name=\"ACME current\", unit=UNIT_AMPERE, decimals=1})"
+            "system.registerSensor({manufacturer=\"ACME\", appIdStart=0x5150, appIdEnd=0x515F, name=\"My sensor\", unit=UNIT_VOLT, decimals=2, min=0, max=42.0})\n\nlocal function cellName(appId)\n  return \"Cell \" .. (appId - 0x5160 + 1)\nend\nsystem.registerSensor({manufacturer=\"ACME\", appIdStart=0x5160, appIdEnd=0x516B, name=cellName, unit=UNIT_VOLT, decimals=2})\n\n-- another manufacturer uses 0x5150 too: the Discover will ask which sensor it is\nsystem.registerSensor({manufacturer=\"Other\", appIdStart=0x5150, name=\"Current\", unit=UNIT_AMPERE, decimals=1})"
           ],
           "notes": []
         },
@@ -9202,11 +9281,13 @@
           "kind": "function",
           "anchor": "a51223f2f0151f25b9e450e8e0ca53795",
           "brief": "Exit the current script.",
-          "description": "",
+          "description": "Since 26.2.0, the page of a system tool or a device config is closed as with the back arrow (without the EVT_CLOSE event), the other scripts close all the pages opened from the home screen.",
           "since": "1.1.0",
           "params": [],
           "returns": "",
-          "examples": [],
+          "examples": [
+            "-- in the event handler of a tool, a confirmation before closing\nlocal function event(widget, category, value, x, y)\n  if category == EVT_CLOSE and unsaved then\n    form.openDialog({title = \"Unsaved changes\", message = \"Quit without saving?\", buttons = {\n      {label = \"Quit\", action = function() system.exit() return true end},\n      {label = \"Cancel\", action = function() return true end},\n    }})\n    return true -- the page stays open\n  end\n  return false\nend"
+          ],
           "notes": []
         },
         {
@@ -9378,9 +9459,9 @@
     }
   ],
   "source": {
-    "url": "https://github.com/FrSkyRC/ETHOS-Feedback-Community/releases/download/nightly26/lua-doc.zip",
-    "release": "nightly26",
-    "sha256": "42165986832dca0a0f8807e1e750769e3f7ef4612055a6322e6596cb515be5d8",
-    "fetched": "2026-10-09"
+    "url": "https://github.com/FrSkyRC/ETHOS-Feedback-Community/releases/download/26.2.0/lua-doc.zip",
+    "release": "26.2.0",
+    "sha256": "b5c2654dd86476a1ad2d0b325c4876d0274338bb47be5b559b815d3040f5b4b6",
+    "fetched": "2026-11-30"
   }
 }

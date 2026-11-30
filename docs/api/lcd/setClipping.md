@@ -45,7 +45,7 @@ lcd.setClipping()                          -- reset
 
 ## Real-world usage
 
-<div class="api-usage">Called 32 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 38 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -53,7 +53,7 @@ lcd.setClipping()                          -- reset
     lcd.setClipping(x, y, w, h)
     ```
 
-    <small>[src/rfsuite/widgets/dashboard/objects/navigation/ah.lua:143](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard/objects/navigation/ah.lua#L143-L143)</small>
+    <small>[src/rfsuite/widgets/dashboard/objects/navigation/ah.lua:143](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/widgets/dashboard/objects/navigation/ah.lua#L143-L143)</small>
 
 === "Example 2"
 
@@ -69,4 +69,4 @@ lcd.setClipping()                          -- reset
     lcd.setClipping(0, 0, lcd.getWindowSize())
     ```
 
-    <small>[src/wfsuite/widgets/dashboard/objects/navigation/ah.lua:270](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/widgets/dashboard/objects/navigation/ah.lua#L270-L270)</small>
+    <small>[src/wfsuite/widgets/dashboard/objects/navigation/ah.lua:270](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/87651f96568882d175e1ec08b107b1e4e6a20478/src/wfsuite/widgets/dashboard/objects/navigation/ah.lua#L270-L270)</small>

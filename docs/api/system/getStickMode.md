@@ -23,3 +23,17 @@ None.
 ## Returns
 
 Stick Mode (1, 2, 3 or 4)
+
+## Real-world usage
+
+<div class="api-usage">Called 1 times across 1 open-source Ethos Lua project. A few short excerpts:</div>
+
+=== "Example 1"
+
+    ```lua
+    -- The two sticks as the radio's stick mode has them, each a square with
+    -- the target corner (bottom left) marked and a dot where the stick is.
+    local mode = (system and system.getStickMode and system.getStickMode()) or 2
+    ```
+
+    <small>[src/wfsuite/app/pages/setup_wizard_receiver.lua:264](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/87651f96568882d175e1ec08b107b1e4e6a20478/src/wfsuite/app/pages/setup_wizard_receiver.lua#L264-L266)</small>

@@ -50,7 +50,7 @@ end
 
 ## Real-world usage
 
-<div class="api-usage">Called 116 times across 10 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 120 times across 10 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -75,4 +75,4 @@ end
     lcd.drawRectangle(infoX, infoY, infoW, infoH)
     ```
 
-    <small>[src/rfsuite/app/alignment_visual.lua:213](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/alignment_visual.lua#L213-L214)</small>
+    <small>[src/rfsuite/app/alignment_visual.lua:85](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/c12d8e2569df1a31778bc8e383b8b8fe448148f8/src/rfsuite/app/alignment_visual.lua#L85-L86)</small>

@@ -2,11 +2,11 @@
  "repos": {
   "rotorflight/rotorflight-lua-ethos-suite": {
    "label": "Rotorflight suite",
-   "sha": "53c7e819afe6293cb7623b5972e4a4d276a90ad1"
+   "sha": "c12d8e2569df1a31778bc8e383b8b8fe448148f8"
   },
   "WingFlight/wingflight-lua-ethos-suite": {
    "label": "Wingflight suite",
-   "sha": "0a7b1c61ad582033adebbe65183702650d4e377a"
+   "sha": "87651f96568882d175e1ec08b107b1e4e6a20478"
   },
   "robthomson/dashx-ethos": {
    "label": "DashX",
@@ -50,7 +50,7 @@
   },
   "FrSkyRC/ETHOS-Feedback-Community": {
    "label": "FrSky official scripts",
-   "sha": "7cab00b5ee95e761965c58ddec2d2b113fedde64"
+   "sha": "bffefbfd7ed3589ee51cee80750e5eab4d2e2466"
   }
  },
  "calls": {
@@ -86,7 +86,7 @@
    ]
   },
   "form.clear": {
-   "count": 227,
+   "count": 231,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -102,15 +102,15 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/pages/adjustments.lua",
-     "line": 812,
-     "start": 811,
+     "line": 864,
+     "start": 863,
      "snippet": "busy = true\nform.clear()"
     },
     {
      "repo": "WingFlight/wingflight-lua-ethos-suite",
      "path": "src/wfsuite/app/pages/adjustments.lua",
-     "line": 546,
-     "start": 545,
+     "line": 660,
+     "start": 659,
      "snippet": "liveFields = {}\nform.clear()"
     },
     {
@@ -123,7 +123,7 @@
    ]
   },
   "form.height": {
-   "count": 58,
+   "count": 61,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "flyingeek/ethos-gps-qrcode",
@@ -151,16 +151,16 @@
      "snippet": "local preCountHeight = form.height()"
     },
     {
-     "repo": "robthomson/dashx-ethos",
-     "path": "src/dashx/app/modules/logs/logs_logs.lua",
-     "line": 143,
-     "start": 143,
-     "snippet": "if lc == 0 then y = form.height() + (dashx.preferences.general.iconsize == 2 and dashx.app.radio.buttonPadding or dashx.app.radio.buttonPaddingSmall) end"
+     "repo": "rotorflight/rotorflight-lua-ethos-suite",
+     "path": "src/rfsuite/app/menu_container.lua",
+     "line": 352,
+     "start": 352,
+     "snippet": "local x, y = 0, form.height() + tilePadding"
     }
    ]
   },
   "form.invalidate": {
-   "count": 44,
+   "count": 49,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "robthomson/dashx-ethos",
@@ -171,15 +171,15 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/pages/power_smartfuel.lua",
-     "line": 129,
-     "start": 129,
+     "line": 136,
+     "start": 136,
      "snippet": "if form.invalidate then form.invalidate() end"
     },
     {
      "repo": "WingFlight/wingflight-lua-ethos-suite",
      "path": "src/wfsuite/app/pages/telemetry.lua",
-     "line": 296,
-     "start": 294,
+     "line": 409,
+     "start": 407,
      "snippet": "markDirty()\nselected[sensorId] = value == true\nif form.invalidate then form.invalidate() end"
     },
     {
@@ -192,7 +192,7 @@
    ]
   },
   "form.addExpansionPanel": {
-   "count": 86,
+   "count": 96,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -210,10 +210,10 @@
     },
     {
      "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/JetWidget/main.lua",
-     "line": 342,
-     "start": 342,
-     "snippet": "panel = form.addExpansionPanel(\"EGT configure\")"
+     "path": "lua/frsky/RB25_S/group/group.lua",
+     "line": 126,
+     "start": 126,
+     "snippet": "local panel = form.addExpansionPanel(\"Copy bank\")"
     },
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
@@ -225,7 +225,7 @@
    ]
   },
   "form.addLine": {
-   "count": 667,
+   "count": 671,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -257,14 +257,14 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/header.lua",
-     "line": 231,
-     "start": 231,
+     "line": 267,
+     "start": 267,
      "snippet": "local line = form.addLine(\"\")"
     }
    ]
   },
   "form.addStaticText": {
-   "count": 219,
+   "count": 227,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -295,14 +295,14 @@
     {
      "repo": "WingFlight/wingflight-lua-ethos-suite",
      "path": "src/wfsuite/app/pages/adjustments.lua",
-     "line": 727,
-     "start": 727,
+     "line": 773,
+     "start": 773,
      "snippet": "local enaLive = form.addStaticText(enaLine, {x = xLive, y = y, w = wLive, h = h}, \"--\")"
     }
    ]
   },
   "form.addBooleanField": {
-   "count": 54,
+   "count": 63,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "robthomson/dashx-ethos",
@@ -311,6 +311,13 @@
     "rotorflight/rotorflight-lua-ethos-suite"
    ],
    "snippets": [
+    {
+     "repo": "rotorflight/rotorflight-lua-ethos-suite",
+     "path": "src/rfsuite/app/setup_wizard_ui.lua",
+     "line": 392,
+     "start": 390,
+     "snippet": "-- An on/off switch in the answers' place: {get, set}, the native field.\nlocal get, set = ui.value(\"check_\" .. i, c.switch[1], c.switch[2])\nlocal f = form.addBooleanField(nil, {x = room - cw, y = y, w = cw, h = h}, get, set)"
+    },
     {
      "repo": "robthomson/dashx-ethos",
      "path": "src/dashx/app/modules/settings/tools/development.lua",
@@ -324,18 +331,11 @@
      "line": 117,
      "start": 117,
      "snippet": "form.addBooleanField(form.addLine(\"@i18n(app.modules.settings.shortcuts_mixed_in_mode)@\"), nil,\n    function()\n        return self.state.mixedIn == true\n    end,\n    function(newValue)\n        self.state.mixedIn = prefBool(newValue, true)\n    end)"
-    },
-    {
-     "repo": "rotorflight/rotorflight-lua-ethos-suite",
-     "path": "src/rfsuite/app/pages/blackbox_edit_page.lua",
-     "line": 365,
-     "start": 364,
-     "snippet": "line = form.addLine(\"@i18n(app.modules.blackbox.rolling_erase)@\")\ncontrolFields.rollingErase = form.addBooleanField(line, nil, function()\n  return (current.rollingErase or 0) == 1\nend, function(value)\n  current.rollingErase = value and 1 or 0\n  markDirty()\nend)"
     }
    ]
   },
   "form.addNumberField": {
-   "count": 229,
+   "count": 234,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -345,13 +345,6 @@
     "rotorflight/rotorflight-lua-ethos-suite"
    ],
    "snippets": [
-    {
-     "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/JetWidget/main.lua",
-     "line": 307,
-     "start": 306,
-     "snippet": "line = panel:addLine(\"Max RPM\")\nrpmMaxEdit = form.addNumberField(line, nil, 0, 10000, function() return widget.maxRpm end, function(newValue) widget.maxRpm = newValue end)"
-    },
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/widgets/dashboard/themes/kevd/configure.lua",
@@ -365,11 +358,18 @@
      "line": 99,
      "start": 98,
      "snippet": "local esc_max_line = esc_panel:addLine(\"Max\")\nformFields[#formFields + 1] = form.addNumberField(esc_max_line, nil, 1, 200, function() return config.esctemp_max end, function(val) config.esctemp_max = clamp(tonumber(val) or THEME_DEFAULTS.esctemp_max, config.esctemp_warn + 1, 200) end, 1)"
+    },
+    {
+     "repo": "FrSkyRC/ETHOS-Feedback-Community",
+     "path": "lua/frsky/RB25_S/group/group.lua",
+     "line": 128,
+     "start": 126,
+     "snippet": "local panel = form.addExpansionPanel(\"Copy bank\")\nlocal line = panel:addLine(\"From\")\nlocal numberField = form.addNumberField(line, nil, 0, 15, function() return fromGroup end, function(newValue) fromGroup = newValue end)"
     }
    ]
   },
   "form.addChoiceField": {
-   "count": 188,
+   "count": 195,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -385,8 +385,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/pages/tune_advisor.lua",
-     "line": 637,
-     "start": 637,
+     "line": 1298,
+     "start": 1298,
      "snippet": "form.addChoiceField(axisLine, nil, AXES, function() return AXES[selected][2] end, onAxis)"
     },
     {
@@ -425,8 +425,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/pages/logs.lua",
-     "line": 540,
-     "start": 540,
+     "line": 517,
+     "start": 517,
      "snippet": "local slider = form.addSliderField(nil, {x = graphPos.x, y = graphPos.sliderY, w = graphPos.w - 8, h = sliderH}, 1, 100, function()\n  return sliderPosition\nend, function(value)\n  sliderPosition = value\nend)"
     },
     {
@@ -435,35 +435,6 @@
      "line": 713,
      "start": 713,
      "snippet": "state.fields.slider = form.addSliderField(nil, {\n    x = layout.graphX,\n    y = layout.sliderY,\n    w = layout.sliderWidth,\n    h = layout.buttonHeight\n}, 1, 100,\nfunction()\n    return state.sliderPosition\nend,\nfunction(newValue)\n    state.sliderPosition = newValue\nend)"
-    }
-   ]
-  },
-  "form.addSourceField": {
-   "count": 6,
-   "projects": [
-    "FrSkyRC/ETHOS-Feedback-Community"
-   ],
-   "snippets": [
-    {
-     "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/JetWidget/main.lua",
-     "line": 358,
-     "start": 357,
-     "snippet": "line = form.addLine(\"Pump source\")\nform.addSourceField(line, nil, function() return widget.pumpSource end, function(newValue) widget.pumpSource = newValue end)"
-    },
-    {
-     "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/JetWidget/main.lua",
-     "line": 295,
-     "start": 294,
-     "snippet": "local line = form.addLine(\"Altitude source\")\nform.addSourceField(line, nil, function() return widget.altSource end, function(newValue) widget.altSource = newValue end)"
-    },
-    {
-     "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/JetWidget/main.lua",
-     "line": 345,
-     "start": 342,
-     "snippet": "panel = form.addExpansionPanel(\"EGT configure\")\nlocal egtMaxEdit\nline = panel:addLine(\"EGT source\")\nform.addSourceField(line, nil, function() return widget.egtSource end, function(newValue)\n  widget.egtSource = newValue\n  if egtMaxEdit ~= nil then\n    egtMaxEdit:suffix(widget.egtSource ~= nil and widget.egtSource:stringUnit() or \"\")\n  end\nend)"
     }
    ]
   },
@@ -493,14 +464,14 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/pages/settings_activelook_settings.lua",
-     "line": 37,
-     "start": 36,
+     "line": 74,
+     "start": 73,
      "snippet": "line = form.addLine(\"@i18n(app.modules.settings.activelook_hide_display)@\")\nform.addSwitchField(line, nil,\n  function() return switchFromConfig(settings.activelook.display_switch) end,\n  function(source)\n    settings.activelook.display_switch = switchToConfig(source)\n    updateSaveEnabled()\n  end)"
     }
    ]
   },
   "form.addTextField": {
-   "count": 4,
+   "count": 5,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "robthomson/dashx-ethos",
@@ -516,11 +487,11 @@
      "snippet": "control = form.addTextField(form.addLine(\"@i18n(app.modules.configuration.craft_name)@\"), textFieldPos(app),\n    function()\n        return state.currentName\n    end,\n    function(newValue)\n        local value = tostring(newValue or \"\")\n        if value ~= state.currentName then\n            state.currentName = value\n            state.dirty = true\n            app:setPageDirty(true)\n        end\n    end)"
     },
     {
-     "repo": "rotorflight/rotorflight-lua-ethos-suite",
-     "path": "src/rfsuite/app/pages/configuration.lua",
-     "line": 231,
-     "start": 228,
-     "snippet": "-- header comment for why: the first page needing one, and why it\n-- can't be corrected in place like every other field type).\nlocal nameLine = form.addLine(\"@i18n(app.modules.configuration.craft_name)@\")\nlocal nameField = form.addTextField(nameLine, nil,\n  function()\n    local craftName = dataRef.data.craftName\n    return craftName and craftName.name or \"\"\n  end,\n  function(value)\n    markDirty()\n    local craftName = dataRef.data.craftName\n    if craftName then craftName.name = value or \"\" end\n  end)"
+     "repo": "WingFlight/wingflight-lua-ethos-suite",
+     "path": "src/wfsuite/app/pages/servos.lua",
+     "line": 255,
+     "start": 252,
+     "snippet": "runtime:buildChrome()\nif listState.names then\n  local nameLine = form.addLine(\"@i18n(app.modules.servos.servo_name)@\")\n  local nameField = form.addTextField(nameLine, nil,\n    function()\n      return editedName\n    end,\n    function(value)\n      editedName = servoNames.clean(value)\n      if not runtime.data then return end\n      runtime.data.name = editedName\n      runtime:refreshDirty()\n    end)"
     },
     {
      "repo": "robthomson/dashx-ethos",
@@ -532,7 +503,7 @@
    ]
   },
   "form.addTextButton": {
-   "count": 80,
+   "count": 78,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "robthomson/ethos-arcade",
@@ -564,7 +535,7 @@
    ]
   },
   "form.addButton": {
-   "count": 92,
+   "count": 101,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "robthomson/dashx-ethos",
@@ -615,7 +586,7 @@
    ]
   },
   "form.getFieldSlots": {
-   "count": 79,
+   "count": 83,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -627,28 +598,28 @@
     {
      "repo": "FrSkyRC/ETHOS-Feedback-Community",
      "path": "lua/frsky/RB25_S/stab/stab.lua",
-     "line": 362,
-     "start": 362,
+     "line": 381,
+     "start": 381,
      "snippet": "local slots = form.getFieldSlots(line, fieldLabels)"
     },
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
-     "path": "src/rfsuite/app/header.lua",
-     "line": 255,
-     "start": 255,
-     "snippet": "local slots = form.getFieldSlots(line, {0, SLOT_HINT, SLOT_HINT, SLOT_HINT, SLOT_HINT})"
-    },
-    {
-     "repo": "WingFlight/wingflight-lua-ethos-suite",
-     "path": "src/wfsuite/app/pages/alignment.lua",
+     "path": "src/rfsuite/app/pages/alignment.lua",
      "line": 61,
      "start": 60,
      "snippet": "local line = form.addLine(\"\")\nlocal slot = form.getFieldSlots(line, {0})[1]"
+    },
+    {
+     "repo": "WingFlight/wingflight-lua-ethos-suite",
+     "path": "src/wfsuite/app/pages/ports.lua",
+     "line": 650,
+     "start": 649,
+     "snippet": "local line = form.addLine(title)\nlocal rowSlot = form.getFieldSlots(line, {0})[1]"
     }
    ]
   },
   "form.openDialog": {
-   "count": 120,
+   "count": 160,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -722,8 +693,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/widgets/activelook.lua",
-     "line": 245,
-     "start": 244,
+     "line": 274,
+     "start": 273,
      "snippet": "if not glasses or not glasses.getWindowSize or not glasses.createLayout then return false end\nlocal w, h = glasses.getWindowSize()"
     }
    ]
@@ -738,14 +709,14 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/widgets/activelook.lua",
-     "line": 272,
-     "start": 269,
+     "line": 309,
+     "start": 306,
      "snippet": "  preflightTopOffset = floor(14 * scale),\n  preflightBottomOffset = floor(2 * scale),\n}\nwidget.layout = glasses.createLayout({\n  x = floor(padding + 0.5),\n  y = floor(padding + 0.5),\n  w = areaW,\n  h = areaH,\n  text = {x = 0, y = 0, font = 1},\n  border = false,\n})"
     }
    ]
   },
   "lcd.RGB": {
-   "count": 637,
+   "count": 651,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
@@ -784,7 +755,7 @@
    ]
   },
   "lcd.GREY": {
-   "count": 32,
+   "count": 46,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -792,13 +763,6 @@
     "rotorflight/rotorflight-lua-ethos-suite"
    ],
    "snippets": [
-    {
-     "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/JetWidget/main.lua",
-     "line": 115,
-     "start": 115,
-     "snippet": "lcd.color(lcd.GREY(0xFF))"
-    },
     {
      "repo": "robthomson/ethos-app-framework",
      "path": "src/rfsuite/app/modules/governor/tools/curves.lua",
@@ -809,14 +773,21 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/pages/setup_governor_curves.lua",
-     "line": 82,
-     "start": 82,
+     "line": 88,
+     "start": 88,
      "snippet": "if lcd.color and lcd.GREY then lcd.color(lcd.GREY(90)) end"
+    },
+    {
+     "repo": "FrSkyRC/ETHOS-Feedback-Community",
+     "path": "lua/frsky/RB25_S/stab/cali/cali.lua",
+     "line": 163,
+     "start": 163,
+     "snippet": "lcd.color(lcd.darkMode() and lcd.GREY(0xFF) or lcd.GREY(0))"
     }
    ]
   },
   "lcd.color": {
-   "count": 601,
+   "count": 787,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -833,17 +804,17 @@
    "snippets": [
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
-     "path": "src/rfsuite/app/alignment_visual.lua",
-     "line": 183,
-     "start": 183,
-     "snippet": "lcd.color(bg)"
+     "path": "src/rfsuite/app/setup_wizard_art.lua",
+     "line": 925,
+     "start": 925,
+     "snippet": "lcd.color(c)"
     },
     {
      "repo": "WingFlight/wingflight-lua-ethos-suite",
      "path": "src/wfsuite/app/alignment_visual.lua",
-     "line": 219,
-     "start": 219,
-     "snippet": "lcd.color(grid)"
+     "line": 55,
+     "start": 55,
+     "snippet": "lcd.color(bg)"
     },
     {
      "repo": "robthomson/omp-ofs3-dashboard",
@@ -855,7 +826,7 @@
    ]
   },
   "lcd.themeColor": {
-   "count": 10,
+   "count": 11,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "flyingeek/ethos-gps-qrcode",
@@ -872,22 +843,23 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/widgets/dashboard/context.lua",
-     "line": 416,
-     "start": 412,
+     "line": 286,
+     "start": 282,
      "snippet": "local function resolveThemeConstant(name)\n  if not supportsSystemThemeColors() then return nil end\n  local key = _G and _G[name]\n  if type(key) ~= \"number\" then return nil end\n  return lcd.themeColor(key)\nend"
     },
     {
      "repo": "WingFlight/wingflight-lua-ethos-suite",
      "path": "src/wfsuite/widgets/dashboard.lua",
-     "line": 466,
-     "start": 464,
+     "line": 486,
+     "start": 484,
      "snippet": "local function resolveToolbarThemeColor(themeColorKey, fallback)\n  if type(themeColorKey) == \"number\" and type(lcd.themeColor) == \"function\" and ensureEthosVersion().atLeast({26, 1, 0}) then\n    return lcd.themeColor(themeColorKey)\n  end\n  return fallback\nend"
     }
    ]
   },
   "lcd.darkMode": {
-   "count": 38,
+   "count": 45,
    "projects": [
+    "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
     "robthomson/dashx-ethos",
@@ -908,8 +880,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/alignment_visual.lua",
-     "line": 168,
-     "start": 168,
+     "line": 44,
+     "start": 44,
      "snippet": "local isDark = lcd.darkMode()"
     },
     {
@@ -922,9 +894,8 @@
    ]
   },
   "lcd.font": {
-   "count": 323,
+   "count": 414,
    "projects": [
-    "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
     "flyingeek/ethos-gps-qrcode",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
@@ -945,17 +916,17 @@
      "snippet": "lcd.font(font)"
     },
     {
-     "repo": "robthomson/ethos-arcade",
-     "path": "src/ethos-arcade/games/gulaxian/game.lua",
-     "line": 914,
-     "start": 914,
+     "repo": "WingFlight/wingflight-lua-ethos-suite",
+     "path": "src/wfsuite/app/pages/setup_wizard_limits.lua",
+     "line": 173,
+     "start": 173,
      "snippet": "lcd.font(FONT_S)"
     },
     {
-     "repo": "WingFlight/wingflight-lua-ethos-suite",
-     "path": "src/wfsuite/app/alignment_visual.lua",
-     "line": 223,
-     "start": 223,
+     "repo": "robthomson/dashx-ethos",
+     "path": "src/dashx/widgets/dashboard/lib/toolbar.lua",
+     "line": 56,
+     "start": 56,
      "snippet": "lcd.font(FONT_XS)"
     }
    ]
@@ -987,8 +958,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/pages/logs.lua",
-     "line": 223,
-     "start": 222,
+     "line": 194,
+     "start": 193,
      "snippet": "lcd.color(color or COLOR_GREY)\nlcd.pen(pen or SOLID)"
     }
    ]
@@ -1016,9 +987,8 @@
    ]
   },
   "lcd.drawLine": {
-   "count": 133,
+   "count": 150,
    "projects": [
-    "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
     "robthomson/dashx-ethos",
@@ -1053,7 +1023,7 @@
    ]
   },
   "lcd.drawFilledTriangle": {
-   "count": 33,
+   "count": 51,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
@@ -1089,7 +1059,7 @@
    ]
   },
   "lcd.drawRectangle": {
-   "count": 116,
+   "count": 120,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
@@ -1120,16 +1090,15 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/alignment_visual.lua",
-     "line": 214,
-     "start": 213,
+     "line": 86,
+     "start": 85,
      "snippet": "lcd.color(grid)\nlcd.drawRectangle(infoX, infoY, infoW, infoH)"
     }
    ]
   },
   "lcd.drawFilledRectangle": {
-   "count": 354,
+   "count": 423,
    "projects": [
-    "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
     "flyingeek/ethos-gps-qrcode",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
@@ -1167,7 +1136,7 @@
    ]
   },
   "lcd.drawCircle": {
-   "count": 26,
+   "count": 37,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
@@ -1181,8 +1150,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/widgets/dashboard/context.lua",
-     "line": 2208,
-     "start": 2208,
+     "line": 1934,
+     "start": 1934,
      "snippet": "lcd.drawCircle(cx, cy, outer)"
     },
     {
@@ -1202,7 +1171,7 @@
    ]
   },
   "lcd.drawFilledCircle": {
-   "count": 54,
+   "count": 89,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
@@ -1227,11 +1196,11 @@
      "snippet": "lcd.color(pointColor)\nlcd.drawFilledCircle(p.x, p.y, r)"
     },
     {
-     "repo": "robthomson/omp-ofs3-dashboard",
-     "path": "src/ofs3/widgets/dashboard/lib/loaders.lua",
-     "line": 100,
-     "start": 99,
-     "snippet": "if lcd.drawFilledCircle then\n    lcd.drawFilledCircle(cx, cy, radius)"
+     "repo": "rotorflight/rotorflight-lua-ethos-suite",
+     "path": "src/rfsuite/app/setup_wizard_art.lua",
+     "line": 926,
+     "start": 925,
+     "snippet": "lcd.color(c)\nlcd.drawFilledCircle(cx, cy, floor(vh * 0.38))"
     }
    ]
   },
@@ -1252,23 +1221,23 @@
      "snippet": "lcd.color(color)\nlcd.drawAnnulusSector(cx, cy, inner, outer, segStart, segEnd)"
     },
     {
+     "repo": "WingFlight/wingflight-lua-ethos-suite",
+     "path": "src/wfsuite/widgets/dashboard/context.lua",
+     "line": 1925,
+     "start": 1924,
+     "snippet": "local mid = startAngle + sweep / 2\nlcd.drawAnnulusSector(cx, cy, inner, outer, startAngle, mid)"
+    },
+    {
      "repo": "robthomson/dashx-ethos",
      "path": "src/dashx/widgets/dashboard/lib/utils.lua",
      "line": 1122,
      "start": 1120,
      "snippet": "local mid = startAngle + sweep / 2\nlcd.drawAnnulusSector(cx, cy, inner, outer, startAngle, mid)\nlcd.drawAnnulusSector(cx, cy, inner, outer, mid, endAngle)"
-    },
-    {
-     "repo": "robthomson/omp-ofs3-dashboard",
-     "path": "src/ofs3/widgets/dashboard/lib/utils.lua",
-     "line": 1006,
-     "start": 995,
-     "snippet": "function utils.drawArc(cx, cy, radius, thickness, startAngle, endAngle, color)\n    lcd.color(color)\n    local outer = radius\n    local inner = math.max(1, radius - (thickness or 6))\n\n    startAngle = startAngle % 360\n    endAngle = endAngle % 360\n    if endAngle <= startAngle then endAngle = endAngle + 360 end\n\n    local sweep = endAngle - startAngle\n    if sweep <= 180 then\n        lcd.drawAnnulusSector(cx, cy, inner, outer, startAngle, endAngle)\n    else\n        local mid = startAngle + sweep / 2\n        lcd.drawAnnulusSector(cx, cy, inner, outer, startAngle, mid)\n        lcd.drawAnnulusSector(cx, cy, inner, outer, mid, endAngle)\n    end\nend"
     }
    ]
   },
   "lcd.drawText": {
-   "count": 409,
+   "count": 484,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -1309,7 +1278,7 @@
    ]
   },
   "lcd.hasFocus": {
-   "count": 15,
+   "count": 17,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
@@ -1326,23 +1295,23 @@
      "snippet": "if not lcd.hasFocus() then return false end"
     },
     {
-     "repo": "robthomson/dashx-ethos",
-     "path": "src/dashx/widgets/dashboard/dashboard.lua",
-     "line": 726,
-     "start": 726,
+     "repo": "rotorflight/rotorflight-lua-ethos-suite",
+     "path": "src/rfsuite/widgets/dashboard.lua",
+     "line": 1486,
+     "start": 1486,
      "snippet": "if category == EVT_KEY and lcd.hasFocus() then"
     },
     {
-     "repo": "rotorflight/rotorflight-lua-ethos-suite",
-     "path": "src/rfsuite/widgets/dashboard.lua",
-     "line": 1893,
-     "start": 1893,
+     "repo": "WingFlight/wingflight-lua-ethos-suite",
+     "path": "src/wfsuite/widgets/dashboard.lua",
+     "line": 2178,
+     "start": 2178,
      "snippet": "if widget.infoPanelVisible and category == EVT_KEY and lcd.hasFocus()"
     }
    ]
   },
   "lcd.loadBitmap": {
-   "count": 35,
+   "count": 28,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -1361,10 +1330,10 @@
     },
     {
      "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/PGC/main.lua",
-     "line": 13,
-     "start": 13,
-     "snippet": "local icon = lcd.loadBitmap(\"pgc.png\")"
+     "path": "lua/frsky/StabilizerConfig/main.lua",
+     "line": 585,
+     "start": 585,
+     "snippet": "local icon = lcd.loadBitmap(\"sc.png\");"
     },
     {
      "repo": "robthomson/dashx-ethos",
@@ -1376,7 +1345,7 @@
    ]
   },
   "lcd.loadMask": {
-   "count": 252,
+   "count": 270,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -1389,15 +1358,15 @@
     {
      "repo": "FrSkyRC/ETHOS-Feedback-Community",
      "path": "lua/frsky/SR6MiniE_Cali/main.lua",
-     "line": 113,
-     "start": 113,
+     "line": 117,
+     "start": 117,
      "snippet": "local icon = lcd.loadMask(\"srx.png\")"
     },
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/pages/logs.lua",
-     "line": 15,
-     "start": 15,
+     "line": 16,
+     "start": 16,
      "snippet": "local folderIcon = lcd.loadMask(\"app/gfx/logs_folder.png\")"
     },
     {
@@ -1410,7 +1379,7 @@
    ]
   },
   "lcd.drawBitmap": {
-   "count": 39,
+   "count": 38,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -1421,6 +1390,13 @@
     "rotorflight/rotorflight-lua-ethos-suite"
    ],
    "snippets": [
+    {
+     "repo": "rotorflight/rotorflight-lua-ethos-suite",
+     "path": "src/rfsuite/app/setup_wizard_art.lua",
+     "line": 731,
+     "start": 731,
+     "snippet": "lcd.drawBitmap(ox, oy, bitmap, fw, fh)"
+    },
     {
      "repo": "robthomson/dashx-ethos",
      "path": "src/dashx/widgets/dashboard/lib/utils.lua",
@@ -1434,13 +1410,6 @@
      "line": 64,
      "start": 64,
      "snippet": "if not pcall(lcd.drawBitmap, x, y, bmp, w, h) then lcd.drawBitmap(x, y, bmp) end"
-    },
-    {
-     "repo": "rotorflight/rotorflight-lua-ethos-suite",
-     "path": "src/rfsuite/widgets/dashboard/context.lua",
-     "line": 1866,
-     "start": 1866,
-     "snippet": "lcd.drawBitmap(math.floor(imgX + 0.5), math.floor(imgY + 0.5), bitmap, math.floor(imgW + 0.5), math.floor(imgH + 0.5))"
     }
    ]
   },
@@ -1454,14 +1423,14 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/widgets/dashboard.lua",
-     "line": 605,
-     "start": 602,
+     "line": 683,
+     "start": 680,
      "snippet": "local minIconY = labelY + (labelH or 0) + iconGap\nlocal iconY = by + bh - iconSize - iconBottomPad\nif iconY < minIconY then iconY = minIconY end\nlcd.drawMask(math.floor(bx + (bw - iconSize) / 2 + 0.5), math.floor(iconY + 0.5), mask)"
     }
    ]
   },
   "lcd.getTextSize": {
-   "count": 259,
+   "count": 361,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -1478,8 +1447,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/tile_grid.lua",
-     "line": 95,
-     "start": 95,
+     "line": 96,
+     "start": 96,
      "snippet": "local tw = lcd.getTextSize(text)"
     },
     {
@@ -1491,15 +1460,15 @@
     },
     {
      "repo": "WingFlight/wingflight-lua-ethos-suite",
-     "path": "src/wfsuite/widgets/dashboard.lua",
-     "line": 517,
-     "start": 517,
-     "snippet": "local tw, th = lcd.getTextSize(label)"
+     "path": "src/wfsuite/app/setup_wizard_ui.lua",
+     "line": 506,
+     "start": 506,
+     "snippet": "local _, th = lcd.getTextSize(\"Ag\")"
     }
    ]
   },
   "lcd.getWindowSize": {
-   "count": 231,
+   "count": 267,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -1519,8 +1488,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/alignment_visual.lua",
-     "line": 162,
-     "start": 162,
+     "line": 38,
+     "start": 38,
      "snippet": "local w, h = lcd.getWindowSize()"
     },
     {
@@ -1540,7 +1509,7 @@
    ]
   },
   "lcd.setClipping": {
-   "count": 32,
+   "count": 38,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
@@ -1573,7 +1542,7 @@
    ]
   },
   "lcd.invalidate": {
-   "count": 153,
+   "count": 161,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -1765,8 +1734,9 @@
    ]
   },
   "model.getModule": {
-   "count": 21,
+   "count": 23,
    "projects": [
+    "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
     "robthomson/dashx-ethos",
@@ -1799,22 +1769,22 @@
    ]
   },
   "serial.open": {
-   "count": 1,
+   "count": 2,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community"
    ],
    "snippets": [
     {
      "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/XAct/config/ui.lua",
-     "line": 25,
-     "start": 25,
-     "snippet": "SportConnection = serial.open(\"sport\", SportInterfaceBandrate, \"8N1\", true)"
+     "path": "lua/frsky/ESC/config/ui.lua",
+     "line": 55,
+     "start": 47,
+     "snippet": "function SetConnectionType(value)\n  WorkingConnectionType = value\n  if (WorkingConnectionType == ConnectionType.RF) then\n    ReleaseSportConnection()\n    print(\"RF module is activated\")\n  else\n    -- no serial library in the simulator\n    if SportConnection == nil and serial ~= nil then\n      SportConnection = serial.open(\"sport\", SportInterfaceBandrate, \"8N1\", true)\n    end\n    if SportConnection ~= nil then\n      print(\"S.Port interface is activated\")\n    else\n      print(\"Failed to activate S.Port interface\")\n    end\n  end\nend"
     }
    ]
   },
   "sport.getSensor": {
-   "count": 16,
+   "count": 15,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -1824,16 +1794,16 @@
    "snippets": [
     {
      "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/SR6MiniE_Cali/main.lua",
-     "line": 35,
-     "start": 35,
-     "snippet": "local sensor = sport.getSensor(0x0c30);"
+     "path": "lua/frsky/XAct/basic.lua",
+     "line": 102,
+     "start": 102,
+     "snippet": "sensor = sport.getSensor(appRange)"
     },
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/tasks/msp/transport_sport.lua",
-     "line": 33,
-     "start": 31,
+     "line": 39,
+     "start": 37,
      "snippet": "local function getSensor()\n  if not sensor then\n    sensor = sport.getSensor({module = moduleNumber or 0, primId = REPLY_FRAME_ID})\n  end\n  return sensor\nend"
     },
     {
@@ -1846,20 +1816,12 @@
    ]
   },
   "storage.read": {
-   "count": 16,
+   "count": 6,
    "projects": [
-    "FrSkyRC/ETHOS-Feedback-Community",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
     "robthomson/ethos-bmfa-caller"
    ],
    "snippets": [
-    {
-     "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/JetWidget/main.lua",
-     "line": 376,
-     "start": 376,
-     "snippet": "widget.pumpSource = storage.read(\"pumpSource\")"
-    },
     {
      "repo": "robthomson/ethos-bmfa-caller",
      "path": "src/bmfa-caller/widget_impl.lua",
@@ -1877,20 +1839,12 @@
    ]
   },
   "storage.write": {
-   "count": 16,
+   "count": 6,
    "projects": [
-    "FrSkyRC/ETHOS-Feedback-Community",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
     "robthomson/ethos-bmfa-caller"
    ],
    "snippets": [
-    {
-     "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/JetWidget/main.lua",
-     "line": 394,
-     "start": 394,
-     "snippet": "storage.write(\"pumpSource\", widget.pumpSource)"
-    },
     {
      "repo": "iNavFlight/ETHOS-Telemetry-Dashboard",
      "path": "src/inav-dashboard/widget.lua",
@@ -1908,7 +1862,7 @@
    ]
   },
   "system.getLocale": {
-   "count": 17,
+   "count": 16,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "flyingeek/ethos-gps-qrcode",
@@ -1972,7 +1926,7 @@
    ]
   },
   "system.getVersion": {
-   "count": 67,
+   "count": 76,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -2019,8 +1973,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/tasks/background.lua",
-     "line": 78,
-     "start": 78,
+     "line": 85,
+     "start": 85,
      "snippet": "local mem = system.getMemoryUsage and system.getMemoryUsage() or {}"
     },
     {
@@ -2039,8 +1993,23 @@
     }
    ]
   },
+  "system.getStickMode": {
+   "count": 1,
+   "projects": [
+    "WingFlight/wingflight-lua-ethos-suite"
+   ],
+   "snippets": [
+    {
+     "repo": "WingFlight/wingflight-lua-ethos-suite",
+     "path": "src/wfsuite/app/pages/setup_wizard_receiver.lua",
+     "line": 266,
+     "start": 264,
+     "snippet": "-- The two sticks as the radio's stick mode has them, each a square with\n-- the target corner (bottom left) marked and a dot where the stick is.\nlocal mode = (system and system.getStickMode and system.getStickMode()) or 2"
+    }
+   ]
+  },
   "system.getSource": {
-   "count": 104,
+   "count": 108,
    "projects": [
     "WingFlight/wingflight-lua-ethos-suite",
     "flyingeek/ethos-gps-qrcode",
@@ -2097,8 +2066,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/tasks/audio_events.lua",
-     "line": 186,
-     "start": 185,
+     "line": 209,
+     "start": 208,
      "snippet": "local function playCommon(file)\n  system.playFile(\"audio/\" .. file)\nend"
     },
     {
@@ -2129,8 +2098,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/tasks/audio_events.lua",
-     "line": 206,
-     "start": 205,
+     "line": 229,
+     "start": 228,
      "snippet": "local function playNumber(value, unit, decimals)\n  if system.playNumber then system.playNumber(value, unit, decimals) end\nend"
     },
     {
@@ -2152,21 +2121,21 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/tasks/audio_events.lua",
-     "line": 233,
-     "start": 232,
+     "line": 256,
+     "start": 255,
      "snippet": "local function haptic()\n  if system.playHaptic then system.playHaptic(\". . . .\") end\nend"
     },
     {
      "repo": "WingFlight/wingflight-lua-ethos-suite",
      "path": "src/wfsuite/app/header.lua",
-     "line": 178,
-     "start": 174,
+     "line": 196,
+     "start": 192,
      "snippet": "local function show(newText)\n  if not newText or newText == \"\" then return end\n  text = newText\n  expiresAt = os.clock() + BANNER_SECONDS\n  if system and system.playHaptic then system.playHaptic(\". . . .\") end\nend"
     }
    ]
   },
   "system.killEvents": {
-   "count": 41,
+   "count": 43,
    "projects": [
     "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
@@ -2175,6 +2144,13 @@
     "rotorflight/rotorflight-lua-ethos-suite"
    ],
    "snippets": [
+    {
+     "repo": "rotorflight/rotorflight-lua-ethos-suite",
+     "path": "src/rfsuite/widgets/dashboard.lua",
+     "line": 1497,
+     "start": 1497,
+     "snippet": "system.killEvents(value)"
+    },
     {
      "repo": "robthomson/dashx-ethos",
      "path": "src/dashx/app/app.lua",
@@ -2188,13 +2164,6 @@
      "line": 912,
      "start": 911,
      "snippet": "if system.killEvents then\n    system.killEvents(value)"
-    },
-    {
-     "repo": "rotorflight/rotorflight-lua-ethos-suite",
-     "path": "src/rfsuite/app/pages/ports.lua",
-     "line": 577,
-     "start": 574,
-     "snippet": "if opts.setEventHandler then\n  opts.setEventHandler(function(category, value)\n    if value == KEY_ENTER_LONG then\n      system.killEvents(KEY_ENTER_BREAK)"
     }
    ]
   },
@@ -2232,25 +2201,24 @@
     }
    ]
   },
-  "system.registerLayout": {
+  "system.registerTheme": {
    "count": 1,
    "projects": [
-    "FrSkyRC/ETHOS-Feedback-Community"
+    "rotorflight/rotorflight-lua-ethos-suite"
    ],
    "snippets": [
     {
-     "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/Layout1P3/main.lua",
-     "line": 4,
-     "start": 3,
-     "snippet": "local function init()\n  system.registerLayout({key=\"XL+3\", widgets={\n    {x=8, y=95, w=784, h=248},\n    {x=8, y=351, w=256, h=56},\n    {x=272, y=351, w=256, h=56},\n    {x=536, y=351, w=256, h=56}\n  }})\nend"
+     "repo": "rotorflight/rotorflight-lua-ethos-suite",
+     "path": "src/rfsuite/widgets/dashboard/themes/kevd/header_bridge.lua",
+     "line": 38,
+     "start": 37,
+     "snippet": "function bridge.registerTheme(theme)\n    local result = system.registerTheme(theme)\n    local key = theme.colors and paletteKey(theme.colors)\n    if key then\n        local image = theme.toolbarBackground\n        -- Native \"light\"/\"dark\" names are not bitmap handles. Palettes shared\n        -- by distinct artwork cannot be disambiguated without an Ethos getter.\n        if type(image) == \"string\" then image = nil end\n        local previous = headers[key]\n        if previous ~= nil and previous ~= image then\n            headers[key] = false\n        else\n            headers[key] = image or false\n        end\n    end\n    return result\nend"
     }
    ]
   },
   "system.registerWidget": {
-   "count": 7,
+   "count": 6,
    "projects": [
-    "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
     "iNavFlight/ETHOS-Telemetry-Dashboard",
     "robthomson/ethos-app-framework",
@@ -2267,18 +2235,18 @@
      "snippet": "local function init()\n    system.registerWidget(widget)\nend"
     },
     {
-     "repo": "FrSkyRC/ETHOS-Feedback-Community",
-     "path": "lua/frsky/JetWidget/main.lua",
-     "line": 398,
-     "start": 397,
-     "snippet": "local function init()\n  system.registerWidget({ key = \"FrkJet\", name = \"Jet dashboard\", create = create, build = build, paint = paint, wakeup = wakeup, configure = configure, read = read, write = write, title = false })\nend"
-    },
-    {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/widgets/dashboard.lua",
-     "line": 2208,
-     "start": 2205,
+     "line": 2459,
+     "start": 2456,
      "snippet": "local function init(opts)\n  opts = opts or {}\n  systemToolHandle = opts.systemToolHandle\n  system.registerWidget(widget)\nend"
+    },
+    {
+     "repo": "robthomson/ethos-app-framework",
+     "path": "src/rfsuite/main.lua",
+     "line": 70,
+     "start": 70,
+     "snippet": "system.registerWidget({\n    name = meta.name,\n    key = meta.key,\n    create = widget.create,\n    wakeup = widget.wakeup,\n    paint = widget.paint,\n    event = widget.event,\n    close = widget.close,\n    persistent = widget.persistent or false,\n    configure = widget.configure,\n    read = widget.read,\n    write = widget.write,\n    menu = widget.menu,\n    title = widget.title\n})"
     }
    ]
   },
@@ -2298,8 +2266,8 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/app/tool.lua",
-     "line": 635,
-     "start": 634,
+     "line": 732,
+     "start": 731,
      "snippet": "local function init()\n  return system.registerSystemTool(tool)\nend"
     },
     {
@@ -2312,8 +2280,8 @@
     {
      "repo": "FrSkyRC/ETHOS-Feedback-Community",
      "path": "lua/frsky/SR6MiniE_Cali/main.lua",
-     "line": 121,
-     "start": 117,
+     "line": 125,
+     "start": 121,
      "snippet": "local function init()\n  if system.registerDeviceConfig ~= nil then\n    system.registerDeviceConfig({category = DEVICE_CATEGORY_RECEIVERS, name = name, bitmap = icon, appIdStart = 0x0C30, appIdEnd = 0x0C30, version = LUA_VERSION, pages = { page }})\n  else\n    system.registerSystemTool(page)\n  end\nend"
     }
    ]
@@ -2342,6 +2310,22 @@
     }
    ]
   },
+  "system.registerGlasses": {
+   "count": 2,
+   "projects": [
+    "WingFlight/wingflight-lua-ethos-suite",
+    "rotorflight/rotorflight-lua-ethos-suite"
+   ],
+   "snippets": [
+    {
+     "repo": "rotorflight/rotorflight-lua-ethos-suite",
+     "path": "src/rfsuite/main.lua",
+     "line": 130,
+     "start": 127,
+     "snippet": "if not glassesRegistrationDone and type(system.registerGlasses) == \"function\" then\n  local ok, enabled = pcall(requireModule(\"lib/settings_store.lua\").startupGlassesEnabled)\n  if ok then\n    if enabled then system.registerGlasses() end"
+    }
+   ]
+  },
   "system.registerTask": {
    "count": 3,
    "projects": [
@@ -2353,15 +2337,15 @@
     {
      "repo": "WingFlight/wingflight-lua-ethos-suite",
      "path": "src/wfsuite/tasks/background.lua",
-     "line": 416,
-     "start": 415,
+     "line": 478,
+     "start": 477,
      "snippet": "local function init()\n  system.registerTask({\n    key = \"wf2bg\",\n    name = \"Wingflight [Background]\",\n    init = taskInit,\n    wakeup = taskWakeup,\n    event = taskEvent,\n  })\nend"
     },
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/tasks/background.lua",
-     "line": 209,
-     "start": 208,
+     "line": 271,
+     "start": 270,
      "snippet": "local function init()\n  system.registerTask({\n    key = \"rf2bg\",\n    name = \"Rotorflight [Background]\",\n    init = taskInit,\n    wakeup = taskWakeup,\n    event = taskEvent,\n  })\nend"
     },
     {
@@ -2374,8 +2358,9 @@
    ]
   },
   "system.exit": {
-   "count": 8,
+   "count": 9,
    "projects": [
+    "FrSkyRC/ETHOS-Feedback-Community",
     "WingFlight/wingflight-lua-ethos-suite",
     "robthomson/dashx-ethos",
     "robthomson/ethos-app-framework",
@@ -2391,18 +2376,18 @@
      "snippet": "if value == KEY_RTN_LONG then\n    log(\"KEY_RTN_LONG\", \"info\")\n    invalidatePages()\n    system.exit()"
     },
     {
-     "repo": "rotorflight/rotorflight-lua-ethos-suite",
-     "path": "src/rfsuite/app/menu_container.lua",
-     "line": 169,
-     "start": 165,
-     "snippet": "local function goBack()\n  if menuGuard and menuGuard.close then menuGuard.close() end\n  local hadFrame, parentScreen = nav.pop()\n  if not hadFrame then\n    system.exit()\n    return\n  end\n  openScreen(nav, menus, rootEntries, parentScreen, setEventHandler, setWakeupHandler, setPaintHandler, setCleanupHandler, taskGuard)\nend"
+     "repo": "FrSkyRC/ETHOS-Feedback-Community",
+     "path": "lua/frsky/XAct/basic.lua",
+     "line": 163,
+     "start": 160,
+     "snippet": "local function wakeup(data)\n  if exitRequested then\n    exitRequested = false\n    system.exit()\n    return\n  end\n  ConfigWakeup(data)\nend"
     },
     {
-     "repo": "robthomson/omp-ofs3-dashboard",
-     "path": "src/ofs3/tools/logs.lua",
-     "line": 328,
-     "start": 321,
-     "snippet": "local function flushExit()\n    if not tool.exitRequested then\n        return false\n    end\n\n    tool.exitRequested = false\n    if system.exit then\n        system.exit()\n    end\n    return true\nend"
+     "repo": "WingFlight/wingflight-lua-ethos-suite",
+     "path": "src/wfsuite/app/menu_container.lua",
+     "line": 168,
+     "start": 164,
+     "snippet": "local function goBack()\n  if menuGuard and menuGuard.close then menuGuard.close() end\n  local hadFrame, parentScreen = nav.pop()\n  if not hadFrame then\n    system.exit()\n    return\n  end\n  openScreen(nav, menus, rootEntries, parentScreen, setEventHandler, setWakeupHandler, setPaintHandler, setCleanupHandler, taskGuard)\nend"
     }
    ]
   },
@@ -2416,9 +2401,9 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/widgets/dashboard/context.lua",
-     "line": 1317,
-     "start": 1315,
-     "snippet": "function utils.getTxBatteryVoltageRange()\n  if system and system.voltageRange then\n    local vmin, vmax = system.voltageRange()\n    if vmin and vmax and vmin < vmax then return vmin, vmax end\n  end\n  return 7.2, 8.4\nend"
+     "line": 990,
+     "start": 989,
+     "snippet": "function utils.getTxBatteryVoltageRange()\n  local vmin, vmax = system.voltageRange()\n  if vmin and vmax and vmin < vmax then return vmin, vmax end\n  return 7.2, 8.4\nend"
     }
    ]
   },
@@ -2462,9 +2447,24 @@
     {
      "repo": "rotorflight/rotorflight-lua-ethos-suite",
      "path": "src/rfsuite/widgets/dashboard.lua",
-     "line": 1289,
-     "start": 1284,
+     "line": 1509,
+     "start": 1504,
      "snippet": "local function launchSystemTool(widget)\n  if not canOpenSystemTool() then return end\n  setToolbarVisible(widget, false)\n  requestPaint(widget)\n  invalidateWidget(widget)\n  system.openPage({system = systemToolHandle})\nend"
+    }
+   ]
+  },
+  "system.toast": {
+   "count": 1,
+   "projects": [
+    "FrSkyRC/ETHOS-Feedback-Community"
+   ],
+   "snippets": [
+    {
+     "repo": "FrSkyRC/ETHOS-Feedback-Community",
+     "path": "lua/frsky/XAct/basic.lua",
+     "line": 77,
+     "start": 74,
+     "snippet": "if system.toast ~= nil then\n  writeDialog:close()\n  writeDialog = nil\n  system.toast(STR(\"SaveSuccessfully\"))"
     }
    ]
   }

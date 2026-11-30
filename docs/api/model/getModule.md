@@ -34,7 +34,7 @@ local module = model.getModule(0)
 
 ## Real-world usage
 
-<div class="api-usage">Called 21 times across 6 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 23 times across 7 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 

@@ -1,6 +1,6 @@
 {
   "channel": "nightly",
-  "lua_doc_url": "https://github.com/FrSkyRC/ETHOS-Feedback-Community/releases/download/nightly26/lua-doc.zip",
+  "lua_doc_url": "https://github.com/FrSkyRC/ETHOS-Feedback-Community/releases/download/26.2.0/lua-doc.zip",
   "examples_repo": "FrSkyRC/ETHOS-Feedback-Community",
   "usage_repos": [
     {
