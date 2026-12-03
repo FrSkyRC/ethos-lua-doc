@@ -26,7 +26,7 @@ form.addButton(line, rect, params)
 
 Fields of `params`:
 
-- `text` (string): button labem
+- `text` (string): button label
 - `icon` (Mask): button bitmap
 - `press` (function): the function which will be called on button press
 - `options` (number): text flags like TEXT_LEFT, TEXT_CENTERED, etc.

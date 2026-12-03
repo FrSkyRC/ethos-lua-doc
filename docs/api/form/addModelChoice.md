@@ -8,7 +8,7 @@ title: form.addModelChoice
 
 # form.addModelChoice
 
-<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
 
 Add a model choice field to the current form, it opens the models list on press.
 

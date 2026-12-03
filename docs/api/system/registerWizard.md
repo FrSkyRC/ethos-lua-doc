@@ -8,7 +8,7 @@ title: system.registerWizard
 
 # system.registerWizard
 
-<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
 
 Register a model category in the model wizard, shown on its first page with the built-in model types (Plane, Glider...). When it is chosen, the wizard shows its pages, then the model name page. Its models are of the "Other" type.
 

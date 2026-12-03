@@ -8,7 +8,7 @@ title: system.toast
 
 # system.toast
 
-<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
 
 Display a short message at the bottom of the screen, closed after a delay or when touched. A new toast replaces the previous one.
 

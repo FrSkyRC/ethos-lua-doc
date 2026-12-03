@@ -24,7 +24,7 @@ Global tables of functions, called with a dot: `lcd.drawText(...)`.
 | [`model`](model/index.md) | 16 | 1.1.0 |
 | [`multimodule`](multimodule/index.md) | 1 | 1.6.0 |
 | [`serial`](serial/index.md) | 1 | 1.1.0 |
-| [`simulator`](simulator/index.md) | 23 | 1.5.0 |
+| [`simulator`](simulator/index.md) | 25 | 1.5.0 |
 | [`sport`](sport/index.md) | 1 | 1.1.0 |
 | [`storage`](storage/index.md) | 2 | 1.1.0 |
 | [`system`](system/index.md) | 39 | 1.1.0 |
@@ -86,15 +86,6 @@ The calls that real scripts use most, counted across the open-source projects li
 
 ## What's new
 
-Added in **26.2.0**:
+Added in **26.2.1**:
 
-- [`form.addModelChoice()`](form/addModelChoice.md): Add a model choice field to the current form, it opens the models list on press.
-- [`simulator.swipe()`](simulator/swipe.md): Simulate a finger slide on the touchscreen
-- [`simulator.injectCrsfFrame()`](simulator/injectCrsfFrame.md): Simulate CRSF telemetry received from the external module. The length and the CRC are computed.
-- [`system.getInstructionsUsage()`](system/getInstructionsUsage.md): Return the percentage of Lua instructions already used in the current script execution cycle.
-- [`system.registerWizard()`](system/registerWizard.md): Register a model category in the model wizard, shown on its first page with the built-in model types (Plane, Glider...). When it is chosen, the wizard shows its pages, then the model name page. Its models are of the "Other" type.
-- [`system.registerGlasses()`](system/registerGlasses.md): Register the ActiveLook glasses support (shows the Model / Glasses page)
-- [`system.registerSensor()`](system/registerSensor.md): Register an S.Port sensor definition, so that it gets recognized (name, unit, decimals, protocol min/max) when the sensors Discover finds an appId in this range, instead of falling back to a generic unnamed sensor.
-- [`system.toast()`](system/toast.md): Display a short message at the bottom of the screen, closed after a delay or when touched. A new toast replaces the previous one.
-- [`Bitmap:scale()`](objects/Bitmap/scale.md): Return the bitmap resized to the given dimensions.
-- [`FormFieldLib:defaultPaint()`](objects/FormFieldLib/defaultPaint.md): Draw the field with its default look, i.e. from the paint handler of a button or a boolean field.
+- [`simulator.setRfMode()`](simulator/setRfMode.md): Set the RF mode, as chosen in the "RF mode" menu when the radio is powered on with PAGE pressed.

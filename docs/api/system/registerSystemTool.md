@@ -28,7 +28,7 @@ Fields of `params`:
 - `icon` (string): tool icon
 - `create` (function, optional): handler called on widget creation, it will return the widget which is passed later to all functions
 - `wakeup` (function, optional): handler called at each loop
-- `event` (function, optional): handler called when an event is received (event not passed to the parent window if the handler returns True)
+- `event` (function, optional): handler called when an event is received (event not passed to the parent window if the handler returns True). EVT_CLOSE when the page is about to be closed (back arrow, since 26.2.0 RTN key too): returning True keeps it open
 - `paint` (function, optional): paint function
 - `close` (function, optional): handler called on page closed
 - `title` (boolean, optional): title

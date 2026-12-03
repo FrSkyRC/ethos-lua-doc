@@ -16,6 +16,8 @@ Exit the current script.
 system.exit()
 ```
 
+Since 26.2.0, the page of a system tool or a device config is closed as with the back arrow (without the EVT_CLOSE event), the other scripts close all the pages opened from the home screen.
+
 ## Parameters
 
 None.
@@ -32,6 +34,20 @@ form.addButton(line, nil, { text = "Done", press = function() system.exit() end 
 ```
 
 In a widget's `configure` form, `system.exit()` leaves the configuration page, as FrSky's gauge example does with an *Exit configuration* button.
+
+```lua title="From the official Ethos documentation"
+-- in the event handler of a tool, a confirmation before closing
+local function event(widget, category, value, x, y)
+  if category == EVT_CLOSE and unsaved then
+    form.openDialog({title = "Unsaved changes", message = "Quit without saving?", buttons = {
+      {label = "Quit", action = function() system.exit() return true end},
+      {label = "Cancel", action = function() return true end},
+    }})
+    return true -- the page stays open
+  end
+  return false
+end
+```
 
 ## Used in
 

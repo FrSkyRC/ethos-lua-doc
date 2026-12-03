@@ -8,7 +8,7 @@ title: Bitmap:scale
 
 # Bitmap:scale
 
-<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
 
 Return the bitmap resized to the given dimensions.
 

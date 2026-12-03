@@ -246,7 +246,7 @@
  },
  {
   "name": "form.openWaitDialog",
-  "signature": "form.openWaitDialog(title, message[, progress, wakeup, close])",
+  "signature": "form.openWaitDialog(title, message[, progress[, closeLabel, wakeup, close]])",
   "brief": "Open a wait dialog.",
   "since": "1.5.10",
   "url": "form/openWaitDialog/"
@@ -666,7 +666,7 @@
  },
  {
   "name": "simulator.touch",
-  "signature": "simulator.touch(x, y)",
+  "signature": "simulator.touch(x, y[, duration])",
   "brief": "Simulate a touch event.",
   "since": "1.5.0",
   "url": "simulator/touch/"
@@ -707,9 +707,16 @@
   "url": "simulator/loadModel/"
  },
  {
+  "name": "simulator.press",
+  "signature": "simulator.press(name[, duration])",
+  "brief": "Simulate a key, trim or function switch press, by its name.",
+  "since": "26.2.0",
+  "url": "simulator/press/"
+ },
+ {
   "name": "simulator.pressKey",
   "signature": "simulator.pressKey(key[, duration])",
-  "brief": "Simulate a key press.",
+  "brief": "Simulate a key press, by its index (see simulator.press() to press it by its name).",
   "since": "1.5.0",
   "url": "simulator/pressKey/"
  },
@@ -819,6 +826,13 @@
   "url": "simulator/reloadScripts/"
  },
  {
+  "name": "simulator.setRfMode",
+  "signature": "simulator.setRfMode(mode)",
+  "brief": "Set the RF mode, as chosen in the \"RF mode\" menu when the radio is powered on with PAGE pressed.",
+  "since": "26.2.1",
+  "url": "simulator/setRfMode/"
+ },
+ {
   "name": "simulator.setDebug",
   "signature": "simulator.setDebug(command, value)",
   "brief": "Enable / Disable debug.",
@@ -877,7 +891,7 @@
  {
   "name": "system.getInstructionsUsage",
   "signature": "local usage = system.getInstructionsUsage()",
-  "brief": "Return the percentage of Lua instructions already used in the current script execution cycle.",
+  "brief": "Return the percentage of the budget already used in the current script execution cycle.",
   "since": "26.2.0",
   "url": "system/getInstructionsUsage/"
  },

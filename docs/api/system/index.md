@@ -18,7 +18,7 @@ title: system namespace
 | [`getAudioVoice()`](getAudioVoice.md) | Return the current audio voice. | 1.5.7 |
 | [`getVersion()`](getVersion.md) | Return Ethos version. | 1.1.0 |
 | [`getMemoryUsage()`](getMemoryUsage.md) | Return Ethos Memory Usage. | 1.1.0 |
-| [`getInstructionsUsage()`](getInstructionsUsage.md) | Return the percentage of Lua instructions already used in the current script execution cycle. | 26.2.0 |
+| [`getInstructionsUsage()`](getInstructionsUsage.md) | Return the percentage of the budget already used in the current script execution cycle. | 26.2.0 |
 | [`getStickMode()`](getStickMode.md) | Return the stick mode. | 1.1.0 |
 | [`getSources()`](getSources.md) | Return the list of sources within a category. | 26.1.0 |
 | [`getSource()`](getSource.md) | Return a Source. | 1.1.0 |

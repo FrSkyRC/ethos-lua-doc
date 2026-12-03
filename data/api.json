@@ -6032,7 +6032,7 @@
             {
               "type": "",
               "optional": false,
-              "description": "table with elements:\n\n- `text` (string): button labem\n- `icon` (Mask): button bitmap\n- `press` (function): the function which will be called on button press\n- `options` (number): text flags like TEXT_LEFT, TEXT_CENTERED, etc.\n- `paint` (function, optional, since 26.2.0): the function which draws the button instead of the default look, with the lcd functions, in the button coordinates. It can call button:defaultPaint() to draw the default look first",
+              "description": "table with elements:\n\n- `text` (string): button label\n- `icon` (Mask): button bitmap\n- `press` (function): the function which will be called on button press\n- `options` (number): text flags like TEXT_LEFT, TEXT_CENTERED, etc.\n- `paint` (function, optional, since 26.2.0): the function which draws the button instead of the default look, with the lcd functions, in the button coordinates. It can call button:defaultPaint() to draw the default look first",
               "name": "params"
             }
           ],
@@ -6499,6 +6499,13 @@
               "name": "progress"
             },
             {
+              "type": "string",
+              "optional": true,
+              "description": "the text of the button closing the dialog, since 26.2.0",
+              "default": "\"Close\"",
+              "name": "closeLabel"
+            },
+            {
               "type": "function",
               "optional": false,
               "description": "handler called on each loop",
@@ -6507,13 +6514,13 @@
             {
               "type": "function",
               "optional": false,
-              "description": "handler called on close",
+              "description": "handler called on close (by the user, not by dialog:close())",
               "name": "close"
             }
           ],
           "returns": "WaitDialog",
           "examples": [
-            "local dialog = form.openWaitDialog({\n  title = \"Wait demo\",\n  message = \"This is a first message\",\n  progress = true,\n  wakeup = function() print(\"Wait Dialog wakeup ...\") end,\n  close = function() print(\"Wait Dialog close ...\") end\n})\ndialog:message(\"This is a second message\")\ndialog:value(50)\ndialog:closeAllowed(false)\ndialog:close()"
+            "local dialog = form.openWaitDialog({\n  title = \"Wait demo\",\n  message = \"This is a first message\",\n  progress = true,\n  closeLabel = \"Cancel\",\n  wakeup = function() print(\"Wait Dialog wakeup ...\") end,\n  close = function() print(\"Wait Dialog close ...\") end\n})\ndialog:message(\"This is a second message\")\ndialog:value(50)\ndialog:closeAllowed(false)\ndialog:close()"
           ],
           "notes": []
         }
@@ -8045,10 +8052,19 @@
               "optional": false,
               "description": "",
               "name": "y"
+            },
+            {
+              "type": "number",
+              "optional": true,
+              "description": "in seconds, from 1 s a long press, since 26.2.0",
+              "default": "0.02",
+              "name": "duration"
             }
           ],
           "returns": "",
-          "examples": [],
+          "examples": [
+            "simulator.touch(400, 240)    -- short press\nsimulator.touch(400, 240, 1) -- long press"
+          ],
           "notes": []
         },
         {
@@ -8151,23 +8167,52 @@
           "notes": []
         },
         {
+          "name": "press",
+          "kind": "function",
+          "anchor": "ac0c483de2a60c31391d766b8b78db6e0",
+          "brief": "Simulate a key, trim or function switch press, by its name.",
+          "description": "",
+          "since": "26.2.0",
+          "params": [
+            {
+              "type": "string",
+              "optional": false,
+              "description": "as in the remote control: \"ENTER\", \"RTN\", \"SYS\", \"MDL\", \"DISP\", \"PAGE\", \"UP\", \"DOWN\", \"LEFT\", \"RIGHT\", trims \"T1-\", \"T1+\"... \"T6+\", function switches \"FS1\", \"FS2\"... (those the radio has)",
+              "name": "name"
+            },
+            {
+              "type": "number",
+              "optional": true,
+              "description": "in seconds, from 0.54 s a long press",
+              "default": "0.02",
+              "name": "duration"
+            }
+          ],
+          "returns": "",
+          "examples": [
+            "simulator.press(\"ENTER\")\nsimulator.press(\"RTN\", 1) -- long press\nsimulator.press(\"T1+\")    -- trim\nsimulator.press(\"FS1\")    -- function switch"
+          ],
+          "notes": []
+        },
+        {
           "name": "pressKey",
           "kind": "function",
           "anchor": "a22e86df688e80a01d21670c666330b12",
-          "brief": "Simulate a key press.",
+          "brief": "Simulate a key press, by its index (see simulator.press() to press it by its name).",
           "description": "",
           "since": "1.5.0",
           "params": [
             {
               "type": "integer",
               "optional": false,
-              "description": "",
+              "description": "KEY_xxx",
               "name": "key"
             },
             {
               "type": "number",
               "optional": true,
               "description": "in seconds",
+              "default": "0.02",
               "name": "duration"
             }
           ],
@@ -8468,6 +8513,27 @@
           "notes": []
         },
         {
+          "name": "setRfMode",
+          "kind": "function",
+          "anchor": "a6dd7c47432648f323668d8f58730c5eb",
+          "brief": "Set the RF mode, as chosen in the \"RF mode\" menu when the radio is powered on with PAGE pressed.",
+          "description": "",
+          "since": "26.2.1",
+          "params": [
+            {
+              "type": "string",
+              "optional": false,
+              "description": "\"default\", \"reduced\" (reduced power, applied by the ACCESS / PXX2 modules only) or \"off\"",
+              "name": "mode"
+            }
+          ],
+          "returns": "",
+          "examples": [
+            "simulator.setRfMode(\"reduced\") -- reduced power\nsimulator.setRfMode(\"off\")     -- RF always off\nsimulator.setRfMode(\"default\")"
+          ],
+          "notes": []
+        },
+        {
           "name": "setDebug",
           "kind": "function",
           "anchor": "ae646c02fcd90e2652a5c891bd08fb545",
@@ -8652,11 +8718,11 @@
           "name": "getInstructionsUsage",
           "kind": "function",
           "anchor": "a6ae9a82ec36450f1fca09a0e2c9bae18",
-          "brief": "Return the percentage of Lua instructions already used in the current script execution cycle.",
-          "description": "",
+          "brief": "Return the percentage of the budget already used in the current script execution cycle.",
+          "description": "In a callback which can not yield (paint, ...) the budget is a number of Lua instructions. In a callback which can yield (wakeup, ...) it is the execution time: the script is suspended when it has been running for too long, and this function returns the percentage of that time already elapsed.",
           "since": "26.2.0",
           "params": [],
-          "returns": "usage (integer): 0 to 100, the script is aborted when reaching 100",
+          "returns": "usage (integer): 0 to 100, the script is aborted (instructions) or suspended (time) when reaching 100",
           "examples": [
             "local function wakeup()\n  while system.getInstructionsUsage() < 80 do\n    -- process the next chunk of a long task\n  end\nend"
           ],
@@ -9007,7 +9073,7 @@
             {
               "type": "",
               "optional": false,
-              "description": "table with elements:\n\n- `name` (string or function): tool name\n- `icon` (string): tool icon\n- `create` (function, optional): handler called on widget creation, it will return the widget which is passed later to all functions\n- `wakeup` (function, optional): handler called at each loop\n- `event` (function, optional): handler called when an event is received (event not passed to the parent window if the handler returns True)\n- `paint` (function, optional): paint function\n- `close` (function, optional): handler called on page closed\n- `title` (boolean, optional): title",
+              "description": "table with elements:\n\n- `name` (string or function): tool name\n- `icon` (string): tool icon\n- `create` (function, optional): handler called on widget creation, it will return the widget which is passed later to all functions\n- `wakeup` (function, optional): handler called at each loop\n- `event` (function, optional): handler called when an event is received (event not passed to the parent window if the handler returns True). EVT_CLOSE when the page is about to be closed (back arrow, since 26.2.0 RTN key too): returning True keeps it open\n- `paint` (function, optional): paint function\n- `close` (function, optional): handler called on page closed\n- `title` (boolean, optional): title",
               "name": "params"
             }
           ],
@@ -9202,11 +9268,13 @@
           "kind": "function",
           "anchor": "a51223f2f0151f25b9e450e8e0ca53795",
           "brief": "Exit the current script.",
-          "description": "",
+          "description": "Since 26.2.0, the page of a system tool or a device config is closed as with the back arrow (without the EVT_CLOSE event), the other scripts close all the pages opened from the home screen.",
           "since": "1.1.0",
           "params": [],
           "returns": "",
-          "examples": [],
+          "examples": [
+            "-- in the event handler of a tool, a confirmation before closing\nlocal function event(widget, category, value, x, y)\n  if category == EVT_CLOSE and unsaved then\n    form.openDialog({title = \"Unsaved changes\", message = \"Quit without saving?\", buttons = {\n      {label = \"Quit\", action = function() system.exit() return true end},\n      {label = \"Cancel\", action = function() return true end},\n    }})\n    return true -- the page stays open\n  end\n  return false\nend"
+          ],
           "notes": []
         },
         {

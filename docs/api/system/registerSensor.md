@@ -8,7 +8,7 @@ title: system.registerSensor
 
 # system.registerSensor
 
-<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
 
 Register an S.Port sensor definition, so that it gets recognized (name, unit, decimals, protocol min/max) when the sensors Discover finds an appId in this range, instead of falling back to a generic unnamed sensor.
 
