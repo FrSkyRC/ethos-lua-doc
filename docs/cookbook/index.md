@@ -14,6 +14,7 @@ Complete scripts you can copy onto a radio. Each recipe is a real file in [`exam
 | [Lua source](lua-source.md) | Source | Computed sources usable in mixes and logic switches |
 | [Timer control](timer-control.md) | Widget | Model timers, touch events, context menus |
 | [Memory monitor](memory-monitor.md) | Task | Measuring heap, bitmap RAM and stack while developing |
+| [MSP link tool](msp-link.md) | System tool | MSP requests to a flight controller over S.Port or CRSF: reads, writes, timeouts |
 
 **Install any recipe:** copy its folder (for example `valuewgt/`) into the radio's `scripts/` folder, or the simulator's, and restart. Widgets then appear in the widget list of **Configure screens**, tools on the System menu, and tasks and sources under the model's **Lua** page.
 
