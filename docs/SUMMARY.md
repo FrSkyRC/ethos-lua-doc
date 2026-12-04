@@ -11,6 +11,7 @@
     - [Drawing on screen](guides/drawing.md)
     - [Forms & configuration UI](guides/forms.md)
     - [Sources & telemetry](guides/telemetry.md)
+    - [Talking to a flight controller](guides/flight-controller.md)
     - [Events, keys & touch](guides/events.md)
     - [Saving settings](guides/storage.md)
     - [Audio & haptics](guides/audio.md)
@@ -31,6 +32,7 @@
     - [Lua source](cookbook/lua-source.md)
     - [Timer control](cookbook/timer-control.md)
     - [Memory monitor](cookbook/memory-monitor.md)
+    - [MSP link tool](cookbook/msp-link.md)
     - Official examples
         - [Overview](examples/official/index.md)
         - examples/official/*.md
