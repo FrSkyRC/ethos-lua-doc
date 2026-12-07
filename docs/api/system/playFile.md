@@ -55,7 +55,7 @@ From callbacks, use absolute paths: relative paths only resolve to your script f
     end
     ```
 
-    <small>[src/rfsuite/tasks/audio_events.lua:185](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/tasks/audio_events.lua#L185-L187)</small>
+    <small>[src/rfsuite/tasks/audio_events.lua:208](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/tasks/audio_events.lua#L208-L210)</small>
 
 === "Example 3"
 

@@ -294,6 +294,8 @@ Used with `model.createSensor()`.
 | <span id="func-positive"></span>`FUNC_POSITIVE` | Function curve: f > 0 |
 | <span id="func-negative"></span>`FUNC_NEGATIVE` | Function curve: f < 0 |
 | <span id="func-abs"></span>`FUNC_ABS` | Function curve: &#124;f&#124; |
+| <span id="internal-module"></span>`INTERNAL_MODULE` | Internal module |
+| <span id="external-module"></span>`EXTERNAL_MODULE` | External module |
 | <span id="undefined-value"></span>`UNDEFINED_VALUE` | Used in sport.getSensor() filters |
 
 ## Legacy / deprecated

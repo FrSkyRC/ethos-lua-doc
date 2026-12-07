@@ -66,7 +66,7 @@ end
     end
     ```
 
-    <small>[src/rfsuite/app/tool.lua:634](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/tool.lua#L634-L636)</small>
+    <small>[src/rfsuite/app/tool.lua:731](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/app/tool.lua#L731-L733)</small>
 
 === "Example 2"
 
@@ -90,4 +90,4 @@ end
     end
     ```
 
-    <small>[lua/frsky/SR6MiniE_Cali/main.lua:117](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/7cab00b5ee95e761965c58ddec2d2b113fedde64/lua/frsky/SR6MiniE_Cali/main.lua#L117-L123)</small>
+    <small>[lua/frsky/SR6MiniE_Cali/main.lua:121](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/e0176d6b5bd53ad0f1fe910c2f539f4c8d229360/lua/frsky/SR6MiniE_Cali/main.lua#L121-L127)</small>

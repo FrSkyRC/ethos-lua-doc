@@ -41,12 +41,28 @@ conn:flush()
 
 ## Real-world usage
 
-<div class="api-usage">Called 1 times across 1 open-source Ethos Lua project. A few short excerpts:</div>
+<div class="api-usage">Called 2 times across 1 open-source Ethos Lua project. A few short excerpts:</div>
 
 === "Example 1"
 
     ```lua
-    SportConnection = serial.open("sport", SportInterfaceBandrate, "8N1", true)
+    function SetConnectionType(value)
+      WorkingConnectionType = value
+      if (WorkingConnectionType == ConnectionType.RF) then
+        ReleaseSportConnection()
+        print("RF module is activated")
+      else
+        -- no serial library in the simulator
+        if SportConnection == nil and serial ~= nil then
+          SportConnection = serial.open("sport", SportInterfaceBandrate, "8N1", true)
+        end
+        if SportConnection ~= nil then
+          print("S.Port interface is activated")
+        else
+          print("Failed to activate S.Port interface")
+        end
+      end
+    end
     ```
 
-    <small>[lua/frsky/XAct/config/ui.lua:25](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/7cab00b5ee95e761965c58ddec2d2b113fedde64/lua/frsky/XAct/config/ui.lua#L25-L25)</small>
+    <small>[lua/frsky/ESC/config/ui.lua:47](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/e0176d6b5bd53ad0f1fe910c2f539f4c8d229360/lua/frsky/ESC/config/ui.lua#L47-L63)</small>

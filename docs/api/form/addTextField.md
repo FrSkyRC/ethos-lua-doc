@@ -45,7 +45,7 @@ form.addTextField(line, form.getFieldSlots(line, {100, 0, "slot3"})[0], function
 
 ## Real-world usage
 
-<div class="api-usage">Called 4 times across 4 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 5 times across 4 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -69,22 +69,22 @@ form.addTextField(line, form.getFieldSlots(line, {100, 0, "slot3"})[0], function
 === "Example 2"
 
     ```lua
-    -- header comment for why: the first page needing one, and why it
-    -- can't be corrected in place like every other field type).
-    local nameLine = form.addLine("@i18n(app.modules.configuration.craft_name)@")
-    local nameField = form.addTextField(nameLine, nil,
-      function()
-        local craftName = dataRef.data.craftName
-        return craftName and craftName.name or ""
-      end,
-      function(value)
-        markDirty()
-        local craftName = dataRef.data.craftName
-        if craftName then craftName.name = value or "" end
-      end)
+    runtime:buildChrome()
+    if listState.names then
+      local nameLine = form.addLine("@i18n(app.modules.servos.servo_name)@")
+      local nameField = form.addTextField(nameLine, nil,
+        function()
+          return editedName
+        end,
+        function(value)
+          editedName = servoNames.clean(value)
+          if not runtime.data then return end
+          runtime.data.name = editedName
+          runtime:refreshDirty()
+        end)
     ```
 
-    <small>[src/rfsuite/app/pages/configuration.lua:228](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/configuration.lua#L228-L240)</small>
+    <small>[src/wfsuite/app/pages/servos.lua:252](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/a2c39a0fba5020bff5bed97a6672c61d6f8c8894/src/wfsuite/app/pages/servos.lua#L252-L264)</small>
 
 === "Example 3"
 

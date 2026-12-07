@@ -26,7 +26,7 @@ form.addButton(line, rect, params)
 
 Fields of `params`:
 
-- `text` (string): button label
+- `text` (string): button labem
 - `icon` (Mask): button bitmap
 - `press` (function): the function which will be called on button press
 - `options` (number): text flags like TEXT_LEFT, TEXT_CENTERED, etc.
@@ -51,7 +51,7 @@ form.addButton(line, nil, {text="Text Button", icon="", press=function() end})
 
 ## Real-world usage
 
-<div class="api-usage">Called 92 times across 8 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 101 times across 8 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 

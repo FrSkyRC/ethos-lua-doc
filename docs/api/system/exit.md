@@ -56,7 +56,7 @@ end
 
 ## Real-world usage
 
-<div class="api-usage">Called 8 times across 5 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 9 times across 6 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -72,6 +72,21 @@ end
 === "Example 2"
 
     ```lua
+    local function wakeup(data)
+      if exitRequested then
+        exitRequested = false
+        system.exit()
+        return
+      end
+      ConfigWakeup(data)
+    end
+    ```
+
+    <small>[lua/frsky/XAct/basic.lua:160](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/e0176d6b5bd53ad0f1fe910c2f539f4c8d229360/lua/frsky/XAct/basic.lua#L160-L167)</small>
+
+=== "Example 3"
+
+    ```lua
     local function goBack()
       if menuGuard and menuGuard.close then menuGuard.close() end
       local hadFrame, parentScreen = nav.pop()
@@ -83,22 +98,4 @@ end
     end
     ```
 
-    <small>[src/rfsuite/app/menu_container.lua:165](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/menu_container.lua#L165-L173)</small>
-
-=== "Example 3"
-
-    ```lua
-    local function flushExit()
-        if not tool.exitRequested then
-            return false
-        end
-    
-        tool.exitRequested = false
-        if system.exit then
-            system.exit()
-        end
-        return true
-    end
-    ```
-
-    <small>[src/ofs3/tools/logs.lua:321](https://github.com/robthomson/omp-ofs3-dashboard/blob/2970572ba2b0a4b47d3789f6cd29c6acdc9b231d/src/ofs3/tools/logs.lua#L321-L331)</small>
+    <small>[src/wfsuite/app/menu_container.lua:164](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/a2c39a0fba5020bff5bed97a6672c61d6f8c8894/src/wfsuite/app/menu_container.lua#L164-L172)</small>

@@ -32,12 +32,10 @@ min (number) and max (number)
 
     ```lua
     function utils.getTxBatteryVoltageRange()
-      if system and system.voltageRange then
-        local vmin, vmax = system.voltageRange()
-        if vmin and vmax and vmin < vmax then return vmin, vmax end
-      end
+      local vmin, vmax = system.voltageRange()
+      if vmin and vmax and vmin < vmax then return vmin, vmax end
       return 7.2, 8.4
     end
     ```
 
-    <small>[src/rfsuite/widgets/dashboard/context.lua:1315](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard/context.lua#L1315-L1321)</small>
+    <small>[src/rfsuite/widgets/dashboard/context.lua:989](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/widgets/dashboard/context.lua#L989-L993)</small>

@@ -67,7 +67,7 @@ if src then system.playNumber(src:value(), src:unit(), src:decimals()) end
     end
     ```
 
-    <small>[src/rfsuite/tasks/audio_events.lua:205](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/tasks/audio_events.lua#L205-L207)</small>
+    <small>[src/rfsuite/tasks/audio_events.lua:228](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/tasks/audio_events.lua#L228-L230)</small>
 
 === "Example 3"
 

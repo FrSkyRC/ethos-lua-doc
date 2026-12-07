@@ -8,7 +8,7 @@ title: system.registerSensor
 
 # system.registerSensor
 
-<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
 
 Register an S.Port sensor definition, so that it gets recognized (name, unit, decimals, protocol min/max) when the sensors Discover finds an appId in this range, instead of falling back to a generic unnamed sensor.
 
@@ -24,7 +24,7 @@ system.registerSensor(params)
 
 Fields of `params`:
 
-- `manufacturer` (string, optional, 15 chars max): when the definitions of several manufacturers match the same appId, the sensors Discover asks the user which one to use, in a menu showing "manufacturer - name". The characteristics of the definition (unit, decimals, limits) are saved with the sensor in the model, which then doesn't need this script anymore
+- `manufacturer` (string, 15 chars max, not empty): when several definitions match the same appId (built-in FrSky ones included), the sensors Discover asks the user which one to use, in a menu showing "manufacturer - name". The characteristics of the definition (unit, decimals, limits) are saved with the sensor in the model, which then doesn't need this script anymore
 - `appIdStart` (integer): first S.Port appId this definition matches
 - `appIdEnd` (integer, optional): last S.Port appId this definition matches (defaults to `appIdStart`, ie a single appId)
 - `name` (string or function): sensor name, or a function called with the sensor's appId and returning its name
@@ -44,15 +44,15 @@ Nothing.
 ## Examples
 
 ```lua title="From the official Ethos documentation"
-system.registerSensor({appIdStart=0x5150, appIdEnd=0x515F, name="My sensor", unit=UNIT_VOLT, decimals=2, min=0, max=42.0})
+system.registerSensor({manufacturer="ACME", appIdStart=0x5150, appIdEnd=0x515F, name="My sensor", unit=UNIT_VOLT, decimals=2, min=0, max=42.0})
 
 local function cellName(appId)
   return "Cell " .. (appId - 0x5160 + 1)
 end
-system.registerSensor({appIdStart=0x5160, appIdEnd=0x516B, name=cellName, unit=UNIT_VOLT, decimals=2})
+system.registerSensor({manufacturer="ACME", appIdStart=0x5160, appIdEnd=0x516B, name=cellName, unit=UNIT_VOLT, decimals=2})
 
 -- another manufacturer uses 0x5150 too: the Discover will ask which sensor it is
-system.registerSensor({manufacturer="ACME", appIdStart=0x5150, name="ACME current", unit=UNIT_AMPERE, decimals=1})
+system.registerSensor({manufacturer="Other", appIdStart=0x5150, name="Current", unit=UNIT_AMPERE, decimals=1})
 ```
 
 ## Used in

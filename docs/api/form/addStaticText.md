@@ -48,7 +48,7 @@ form.addStaticText(line, nil, "Static Text")
 
 ## Real-world usage
 
-<div class="api-usage">Called 219 times across 10 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 227 times across 10 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -64,7 +64,7 @@ form.addStaticText(line, nil, "Static Text")
     previewTop = form.addStaticText(layoutLine, slots[2], "")
     ```
 
-    <small>[src/rfsuite/app/pages/settings_activelook_mode.lua:41](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/settings_activelook_mode.lua#L41-L41)</small>
+    <small>[src/rfsuite/app/pages/settings_activelook_mode.lua:41](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/app/pages/settings_activelook_mode.lua#L41-L41)</small>
 
 === "Example 3"
 
@@ -72,4 +72,4 @@ form.addStaticText(line, nil, "Static Text")
     local enaLive = form.addStaticText(enaLine, {x = xLive, y = y, w = wLive, h = h}, "--")
     ```
 
-    <small>[src/wfsuite/app/pages/adjustments.lua:727](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/app/pages/adjustments.lua#L727-L727)</small>
+    <small>[src/wfsuite/app/pages/adjustments.lua:773](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/a2c39a0fba5020bff5bed97a6672c61d6f8c8894/src/wfsuite/app/pages/adjustments.lua#L773-L773)</small>

@@ -52,9 +52,17 @@ Scaling at draw time is convenient, but an image that is always shown small shou
 
 ## Real-world usage
 
-<div class="api-usage">Called 39 times across 7 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 38 times across 7 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
+
+    ```lua
+    lcd.drawBitmap(ox, oy, bitmap, fw, fh)
+    ```
+
+    <small>[src/rfsuite/app/setup_wizard_art.lua:731](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/app/setup_wizard_art.lua#L731-L731)</small>
+
+=== "Example 2"
 
     ```lua
     lcd.drawBitmap(img_x, img_y, bitmapPtr, img_w, img_h)
@@ -62,18 +70,10 @@ Scaling at draw time is convenient, but an image that is always shown small shou
 
     <small>[src/dashx/widgets/dashboard/lib/utils.lua:948](https://github.com/robthomson/dashx-ethos/blob/6dcae492715da80d210cb4c6b16c3881c9791e2a/src/dashx/widgets/dashboard/lib/utils.lua#L948-L948)</small>
 
-=== "Example 2"
+=== "Example 3"
 
     ```lua
     if not pcall(lcd.drawBitmap, x, y, bmp, w, h) then lcd.drawBitmap(x, y, bmp) end
     ```
 
     <small>[src/inav-dashboard/render/gps_lock.lua:64](https://github.com/iNavFlight/ETHOS-Telemetry-Dashboard/blob/656975b84cbbbc3bd7861bdf2a92b4686937280e/src/inav-dashboard/render/gps_lock.lua#L64-L64)</small>
-
-=== "Example 3"
-
-    ```lua
-    lcd.drawBitmap(math.floor(imgX + 0.5), math.floor(imgY + 0.5), bitmap, math.floor(imgW + 0.5), math.floor(imgH + 0.5))
-    ```
-
-    <small>[src/rfsuite/widgets/dashboard/context.lua:1866](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard/context.lua#L1866-L1866)</small>

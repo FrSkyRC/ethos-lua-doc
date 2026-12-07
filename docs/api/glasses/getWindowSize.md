@@ -39,4 +39,4 @@ width (integer): window with
     local w, h = glasses.getWindowSize()
     ```
 
-    <small>[src/rfsuite/widgets/activelook.lua:244](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/activelook.lua#L244-L245)</small>
+    <small>[src/rfsuite/widgets/activelook.lua:273](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/widgets/activelook.lua#L273-L274)</small>

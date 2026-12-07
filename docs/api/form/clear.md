@@ -37,7 +37,7 @@ form.clear()
 
 ## Real-world usage
 
-<div class="api-usage">Called 227 times across 9 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 231 times across 9 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -46,7 +46,7 @@ form.clear()
     form.clear()
     ```
 
-    <small>[src/rfsuite/app/pages/adjustments.lua:811](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/adjustments.lua#L811-L812)</small>
+    <small>[src/rfsuite/app/pages/adjustments.lua:863](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/app/pages/adjustments.lua#L863-L864)</small>
 
 === "Example 2"
 
@@ -55,7 +55,7 @@ form.clear()
     form.clear()
     ```
 
-    <small>[src/wfsuite/app/pages/adjustments.lua:545](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/app/pages/adjustments.lua#L545-L546)</small>
+    <small>[src/wfsuite/app/pages/adjustments.lua:659](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/a2c39a0fba5020bff5bed97a6672c61d6f8c8894/src/wfsuite/app/pages/adjustments.lua#L659-L660)</small>
 
 === "Example 3"
 

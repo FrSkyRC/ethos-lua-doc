@@ -51,7 +51,7 @@ Using theme colors keeps a script readable on light and dark themes. All indexes
 
 ## Real-world usage
 
-<div class="api-usage">Called 10 times across 3 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 11 times across 3 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -73,7 +73,7 @@ Using theme colors keeps a script readable on light and dark themes. All indexes
     end
     ```
 
-    <small>[src/rfsuite/widgets/dashboard/context.lua:412](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard/context.lua#L412-L417)</small>
+    <small>[src/rfsuite/widgets/dashboard/context.lua:282](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/widgets/dashboard/context.lua#L282-L287)</small>
 
 === "Example 3"
 
@@ -86,4 +86,4 @@ Using theme colors keeps a script readable on light and dark themes. All indexes
     end
     ```
 
-    <small>[src/wfsuite/widgets/dashboard.lua:464](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/widgets/dashboard.lua#L464-L469)</small>
+    <small>[src/wfsuite/widgets/dashboard.lua:484](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/a2c39a0fba5020bff5bed97a6672c61d6f8c8894/src/wfsuite/widgets/dashboard.lua#L484-L489)</small>

@@ -30,7 +30,7 @@ Nothing.
 
 ## Real-world usage
 
-<div class="api-usage">Called 44 times across 4 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 49 times across 4 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -38,7 +38,7 @@ Nothing.
     if form.invalidate then form.invalidate() end
     ```
 
-    <small>[src/rfsuite/app/pages/power_smartfuel.lua:129](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/power_smartfuel.lua#L129-L129)</small>
+    <small>[src/rfsuite/app/pages/power_smartfuel.lua:136](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/app/pages/power_smartfuel.lua#L136-L136)</small>
 
 === "Example 2"
 
@@ -48,7 +48,7 @@ Nothing.
     if form.invalidate then form.invalidate() end
     ```
 
-    <small>[src/wfsuite/app/pages/telemetry.lua:294](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/app/pages/telemetry.lua#L294-L296)</small>
+    <small>[src/wfsuite/app/pages/telemetry.lua:407](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/a2c39a0fba5020bff5bed97a6672c61d6f8c8894/src/wfsuite/app/pages/telemetry.lua#L407-L409)</small>
 
 === "Example 3"
 

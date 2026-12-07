@@ -15,13 +15,13 @@ title: simulator namespace
 | Function | Description | Since |
 | --- | --- | --- |
 | [`touch()`](touch.md) | Simulate a touch event. | 1.5.0 |
-| [`swipe()`](swipe.md) | Simulate a finger slide on the touchscreen | 26.2.0 |
+| [`swipe()`](swipe.md) | Simulate a finger slide on the touchscreen. | 26.2.0 |
 | [`setReadOnly()`](setReadOnly.md) | Load a model. | 1.5.0 |
 | [`resetInactivityTimer()`](resetInactivityTimer.md) | Reset the inactivity timer. | 26.1.0 |
 | [`resetBacklightTimer()`](resetBacklightTimer.md) | Reset the backlight timer. | 26.1.0 |
 | [`loadModel()`](loadModel.md) | Load a model. | 1.5.0 |
 | [`press()`](press.md) | Simulate a key, trim or function switch press, by its name. | 26.2.0 |
-| [`pressKey()`](pressKey.md) | Simulate a key press, by its index (see simulator.press() to press it by its name). | 1.5.0 |
+| [`pressKey()`](pressKey.md) | Simulate a key press, by its index (see simulator.press() to press it by its name) | 1.5.0 |
 | [`pressFunctionSwitch()`](pressFunctionSwitch.md) | Simulate a function switch press. | 26.1.0 |
 | [`setSwitch()`](setSwitch.md) | Set a switch position. | 1.5.0 |
 | [`resetSwitches()`](resetSwitches.md) | Reset the switchs positions. | 26.1.0 |
@@ -37,5 +37,4 @@ title: simulator namespace
 | [`turnRotaryEncoder()`](turnRotaryEncoder.md) | Simulate the rotary encoder. | 1.5.0 |
 | [`enterText()`](enterText.md) | Enter text. | 26.1.0 |
 | [`reloadScripts()`](reloadScripts.md) | Reload the Lua scripts. | 26.1.0 |
-| [`setRfMode()`](setRfMode.md) | Set the RF mode, as chosen in the "RF mode" menu when the radio is powered on with PAGE pressed. | 26.2.1 |
 | [`setDebug()`](setDebug.md) | Enable / Disable debug. | 26.1.0 |

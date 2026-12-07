@@ -8,7 +8,7 @@ title: system.toast
 
 # system.toast
 
-<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
 
 Display a short message at the bottom of the screen, closed after a delay or when touched. A new toast replaces the previous one.
 
@@ -35,3 +35,18 @@ system.toast("Saved")
 system.toast("Battery low", lcd.RGB(255, 0, 0), 5000)
 system.toast("No GPS fix", lcd.themeColor(THEME_ERROR_COLOR))
 ```
+
+## Real-world usage
+
+<div class="api-usage">Called 1 times across 1 open-source Ethos Lua project. A few short excerpts:</div>
+
+=== "Example 1"
+
+    ```lua
+    if system.toast ~= nil then
+      writeDialog:close()
+      writeDialog = nil
+      system.toast(STR("SaveSuccessfully"))
+    ```
+
+    <small>[lua/frsky/XAct/basic.lua:74](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/e0176d6b5bd53ad0f1fe910c2f539f4c8d229360/lua/frsky/XAct/basic.lua#L74-L77)</small>

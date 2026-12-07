@@ -66,7 +66,7 @@ form.addLine("Label", nil, false) -- no separator
 
 ## Real-world usage
 
-<div class="api-usage">Called 667 times across 11 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 671 times across 11 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -90,4 +90,4 @@ form.addLine("Label", nil, false) -- no separator
     local line = form.addLine("")
     ```
 
-    <small>[src/rfsuite/app/header.lua:231](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/header.lua#L231-L231)</small>
+    <small>[src/rfsuite/app/header.lua:267](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/app/header.lua#L267-L267)</small>

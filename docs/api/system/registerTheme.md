@@ -57,3 +57,31 @@ return {init=init}
 ## Used in
 
 - [theme](../../examples/official/theme.md)
+
+## Real-world usage
+
+<div class="api-usage">Called 1 times across 1 open-source Ethos Lua project. A few short excerpts:</div>
+
+=== "Example 1"
+
+    ```lua
+    function bridge.registerTheme(theme)
+        local result = system.registerTheme(theme)
+        local key = theme.colors and paletteKey(theme.colors)
+        if key then
+            local image = theme.toolbarBackground
+            -- Native "light"/"dark" names are not bitmap handles. Palettes shared
+            -- by distinct artwork cannot be disambiguated without an Ethos getter.
+            if type(image) == "string" then image = nil end
+            local previous = headers[key]
+            if previous ~= nil and previous ~= image then
+                headers[key] = false
+            else
+                headers[key] = image or false
+            end
+        end
+        return result
+    end
+    ```
+
+    <small>[src/rfsuite/widgets/dashboard/themes/kevd/header_bridge.lua:37](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/widgets/dashboard/themes/kevd/header_bridge.lua#L37-L53)</small>
