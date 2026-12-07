@@ -8,7 +8,7 @@ title: Bitmap:scale
 
 # Bitmap:scale
 
-<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
 
 Return the bitmap resized to the given dimensions.
 
@@ -16,12 +16,14 @@ Return the bitmap resized to the given dimensions.
 bitmap:scale(width[, height])
 ```
 
+The pixels are interpolated (bilinear) unless lcd.antialias(false) was called, in that case the nearest pixel is used
+
 ## Parameters
 
 | Name | Type | Required | Description |
 | --- | --- | --- | --- |
-| `width` | integer, in pixels | yes | If 0, the aspect ratio is preserved (height must be given) |
-| `height` | integer, in pixels | optional | If 0 or omitted, the aspect ratio is preserved |
+| `width` | integer, in pixels | yes | . If 0, the aspect ratio is preserved (height must be given) |
+| `height` | optional integer, in pixels | optional (default `0`) | . If 0 or omitted, the aspect ratio is preserved |
 
 ## Returns
 

@@ -64,9 +64,18 @@ Full example in [Drawing on screen](../../guides/drawing.md#shapes).
     lcd.drawAnnulusSector(cx, cy, inner, outer, segStart, segEnd)
     ```
 
-    <small>[src/rfsuite/widgets/dashboard/objects/dial/rainbow.lua:97](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard/objects/dial/rainbow.lua#L97-L98)</small>
+    <small>[src/rfsuite/widgets/dashboard/objects/dial/rainbow.lua:97](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/widgets/dashboard/objects/dial/rainbow.lua#L97-L98)</small>
 
 === "Example 2"
+
+    ```lua
+    local mid = startAngle + sweep / 2
+    lcd.drawAnnulusSector(cx, cy, inner, outer, startAngle, mid)
+    ```
+
+    <small>[src/wfsuite/widgets/dashboard/context.lua:1924](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/a2c39a0fba5020bff5bed97a6672c61d6f8c8894/src/wfsuite/widgets/dashboard/context.lua#L1924-L1925)</small>
+
+=== "Example 3"
 
     ```lua
     local mid = startAngle + sweep / 2
@@ -75,28 +84,3 @@ Full example in [Drawing on screen](../../guides/drawing.md#shapes).
     ```
 
     <small>[src/dashx/widgets/dashboard/lib/utils.lua:1120](https://github.com/robthomson/dashx-ethos/blob/6dcae492715da80d210cb4c6b16c3881c9791e2a/src/dashx/widgets/dashboard/lib/utils.lua#L1120-L1122)</small>
-
-=== "Example 3"
-
-    ```lua
-    function utils.drawArc(cx, cy, radius, thickness, startAngle, endAngle, color)
-        lcd.color(color)
-        local outer = radius
-        local inner = math.max(1, radius - (thickness or 6))
-    
-        startAngle = startAngle % 360
-        endAngle = endAngle % 360
-        if endAngle <= startAngle then endAngle = endAngle + 360 end
-    
-        local sweep = endAngle - startAngle
-        if sweep <= 180 then
-            lcd.drawAnnulusSector(cx, cy, inner, outer, startAngle, endAngle)
-        else
-            local mid = startAngle + sweep / 2
-            lcd.drawAnnulusSector(cx, cy, inner, outer, startAngle, mid)
-            lcd.drawAnnulusSector(cx, cy, inner, outer, mid, endAngle)
-        end
-    end
-    ```
-
-    <small>[src/ofs3/widgets/dashboard/lib/utils.lua:995](https://github.com/robthomson/omp-ofs3-dashboard/blob/2970572ba2b0a4b47d3789f6cd29c6acdc9b231d/src/ofs3/widgets/dashboard/lib/utils.lua#L995-L1012)</small>

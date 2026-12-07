@@ -8,9 +8,9 @@ title: simulator.swipe
 
 # simulator.swipe
 
-<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
 
-Simulate a finger slide on the touchscreen
+Simulate a finger slide on the touchscreen.
 
 ```lua
 simulator.swipe(x1, y1, x2, y2)

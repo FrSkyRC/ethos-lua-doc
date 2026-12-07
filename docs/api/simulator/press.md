@@ -8,7 +8,7 @@ title: simulator.press
 
 # simulator.press
 
-<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
 
 Simulate a key, trim or function switch press, by its name.
 

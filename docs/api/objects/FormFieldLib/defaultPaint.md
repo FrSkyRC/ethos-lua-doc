@@ -8,7 +8,7 @@ title: FormFieldLib:defaultPaint
 
 # FormFieldLib:defaultPaint
 
-<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.0</span></div>
+<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.0</span></div>
 
 Draw the field with its default look, i.e. from the paint handler of a button or a boolean field.
 

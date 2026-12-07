@@ -47,7 +47,7 @@ See [Translations](../../guides/i18n.md) for a translation-file pattern.
 
 ## Real-world usage
 
-<div class="api-usage">Called 17 times across 3 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 16 times across 3 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -63,7 +63,7 @@ See [Translations](../../guides/i18n.md) for a translation-file pattern.
     local locale = system.getLocale()
     ```
 
-    <small>[lua/frsky/RB25_S/stab/i18n/i18n.lua:1](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/7cab00b5ee95e761965c58ddec2d2b113fedde64/lua/frsky/RB25_S/stab/i18n/i18n.lua#L1-L1)</small>
+    <small>[lua/frsky/RB25_S/stab/i18n/i18n.lua:1](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/e0176d6b5bd53ad0f1fe910c2f539f4c8d229360/lua/frsky/RB25_S/stab/i18n/i18n.lua#L1-L1)</small>
 
 === "Example 3"
 

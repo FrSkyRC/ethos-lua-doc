@@ -55,4 +55,4 @@ form.addFileField(line, nil, "/audio/en/system", "audio", function() return file
     end)
     ```
 
-    <small>[lua/frsky/RB25_S/stab/basic/basic.lua:101](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/7cab00b5ee95e761965c58ddec2d2b113fedde64/lua/frsky/RB25_S/stab/basic/basic.lua#L101-L105)</small>
+    <small>[lua/frsky/RB25_S/stab/basic/basic.lua:101](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/e0176d6b5bd53ad0f1fe910c2f539f4c8d229360/lua/frsky/RB25_S/stab/basic/basic.lua#L101-L105)</small>

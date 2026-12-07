@@ -31,7 +31,7 @@ title: system namespace
 | [`registerLayout()`](registerLayout.md) | Register a Lua Layout. | 1.5.8 |
 | [`registerTheme()`](registerTheme.md) | Register a Lua Theme. | 26.1.0 |
 | [`registerWidget()`](registerWidget.md) | Register a Lua Widget. | 1.1.0 |
-| [`registerWizardPage()`](registerWizardPage.md) | Register a page in the model wizard | 1.6.5 |
+| [`registerWizardPage()`](registerWizardPage.md) | Register a page in the model wizard. | 1.6.5 |
 | [`registerWizard()`](registerWizard.md) | Register a model category in the model wizard, shown on its first page with the built-in model types (Plane, Glider...). When it is chosen, the wizard shows its pages, then the model name page. Its models are of the "Other" type. | 26.2.0 |
 | [`registerSystemTool()`](registerSystemTool.md) | Register a Lua System Tool. | 1.1.0 |
 | [`registerMultimoduleProtocol()`](registerMultimoduleProtocol.md) | Register a Multimodule Protocol. | 1.3.0 |

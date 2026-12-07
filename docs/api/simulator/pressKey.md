@@ -10,7 +10,7 @@ title: simulator.pressKey
 
 <div class="api-badges"><span class="api-badge api-badge--since">since 1.5.0</span></div>
 
-Simulate a key press, by its index (see simulator.press() to press it by its name).
+Simulate a key press, by its index (see simulator.press() to press it by its name)
 
 ```lua
 simulator.pressKey(key[, duration])

@@ -64,7 +64,7 @@ end
 
 ## Real-world usage
 
-<div class="api-usage">Called 259 times across 10 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 363 times across 10 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -72,7 +72,7 @@ end
     local tw = lcd.getTextSize(text)
     ```
 
-    <small>[src/rfsuite/app/tile_grid.lua:95](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/tile_grid.lua#L95-L95)</small>
+    <small>[src/rfsuite/app/tile_grid.lua:96](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/f43ab1bab250900d143ee90208c4edd5fd146092/src/rfsuite/app/tile_grid.lua#L96-L96)</small>
 
 === "Example 2"
 
@@ -85,7 +85,7 @@ end
 === "Example 3"
 
     ```lua
-    local tw, th = lcd.getTextSize(label)
+    local _, th = lcd.getTextSize("Ag")
     ```
 
-    <small>[src/wfsuite/widgets/dashboard.lua:517](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/widgets/dashboard.lua#L517-L517)</small>
+    <small>[src/wfsuite/app/setup_wizard_ui.lua:506](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/a2c39a0fba5020bff5bed97a6672c61d6f8c8894/src/wfsuite/app/setup_wizard_ui.lua#L506-L506)</small>

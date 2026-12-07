@@ -50,7 +50,7 @@ lcd.invalidate(0, 0, 100, 100)
 
 ## Real-world usage
 
-<div class="api-usage">Called 153 times across 13 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 161 times across 13 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -67,7 +67,7 @@ lcd.invalidate(0, 0, 100, 100)
     lcd.invalidate()
     ```
 
-    <small>[lua/frsky/RB25_S/stab/cali/cali.lua:224](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/7cab00b5ee95e761965c58ddec2d2b113fedde64/lua/frsky/RB25_S/stab/cali/cali.lua#L224-L225)</small>
+    <small>[lua/frsky/RB25_S/stab/cali/cali.lua:224](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/e0176d6b5bd53ad0f1fe910c2f539f4c8d229360/lua/frsky/RB25_S/stab/cali/cali.lua#L224-L225)</small>
 
 === "Example 3"
 
