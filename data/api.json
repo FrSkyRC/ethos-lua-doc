@@ -2115,7 +2115,7 @@
           "kind": "function",
           "anchor": "a1518d092d315d8c3384575995568fcd9",
           "brief": "Return the source value / Set the source value on Lua sources / Vars / Telemetry sensors.",
-          "description": "",
+          "description": "The value of a Var is not rounded (100.0 for 100%). It can only be set when the Var value is a constant (not a source).",
           "since": "1.1.0",
           "params": [
             {
