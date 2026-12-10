@@ -8,6 +8,7 @@ These are FrSky's own example scripts from [ETHOS-Feedback-Community](https://gi
 | [active-look](active-look.md) | Script | Drive ActiveLook smart glasses (`glasses` namespace). |
 | [bluetooth](bluetooth.md) | System tool | Scan and connect Bluetooth devices (`bluetooth` namespace). |
 | [custom-sensor](custom-sensor.md) | Sensor | Create a telemetry sensor whose value is computed in Lua. |
+| [expo-formulas](expo-formulas.md) | Script | Offer the Spektrum, Graupner and Futaba expo formulas in the model setup (`system.registerExpoFormula()`). |
 | [layout](layout.md) | Layout | Register a custom screen layout (`system.registerLayout`). |
 | [lazy-loading](lazy-loading.md) | Widget | Keep startup RAM small by loading tool/widget code on first use. |
 | [memstatus](memstatus.md) | Task | Background task that prints Lua and bitmap RAM every few seconds. |

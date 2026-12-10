@@ -8,7 +8,7 @@ title: simulator.setRfMode
 
 # simulator.setRfMode
 
-<div class="api-badges"><span class="api-badge api-badge--new">since 26.2.1</span></div>
+<div class="api-badges"><span class="api-badge api-badge--since">since 26.2.1</span></div>
 
 Set the RF mode, as chosen in the "RF mode" menu when the radio is powered on with PAGE pressed.
 

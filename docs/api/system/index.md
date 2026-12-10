@@ -41,6 +41,7 @@ title: system namespace
 | [`registerMlrsModule()`](registerMlrsModule.md) | Register the mLRS Module. | 26.1.0 |
 | [`registerCrossfireModule()`](registerCrossfireModule.md) | Register the TBS Crossfire Module. | 1.3.1 |
 | [`registerGlasses()`](registerGlasses.md) | Register the ActiveLook glasses support (shows the Model / Glasses page) | 26.2.0 |
+| [`registerExpoFormula()`](registerExpoFormula.md) | Register the expo formula of another brand, which can then be chosen in the model setup | 27.0.0 |
 | [`registerSource()`](registerSource.md) | Register a Lua Source. | 1.1.0 |
 | [`registerSensor()`](registerSensor.md) | Register an S.Port sensor definition, so that it gets recognized (name, unit, decimals, protocol min/max) when the sensors Discover finds an appId in this range, instead of falling back to a generic unnamed sensor. | 26.2.0 |
 | [`registerTask()`](registerTask.md) | Register a Lua Task. | 1.5.0 |

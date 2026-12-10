@@ -27,7 +27,7 @@ Global tables of functions, called with a dot: `lcd.drawText(...)`.
 | [`simulator`](simulator/index.md) | 25 | 1.5.0 |
 | [`sport`](sport/index.md) | 1 | 1.1.0 |
 | [`storage`](storage/index.md) | 2 | 1.1.0 |
-| [`system`](system/index.md) | 39 | 1.1.0 |
+| [`system`](system/index.md) | 40 | 1.1.0 |
 
 ## Objects
 
@@ -86,6 +86,6 @@ The calls that real scripts use most, counted across the open-source projects li
 
 ## What's new
 
-Added in **26.2.1**:
+Added in **27.0.0**:
 
-- [`simulator.setRfMode()`](simulator/setRfMode.md): Set the RF mode, as chosen in the "RF mode" menu when the radio is powered on with PAGE pressed.
+- [`system.registerExpoFormula()`](system/registerExpoFormula.md): Register the expo formula of another brand, which can then be chosen in the model setup

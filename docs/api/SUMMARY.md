@@ -164,6 +164,7 @@
         - [registerMlrsModule](system/registerMlrsModule.md)
         - [registerCrossfireModule](system/registerCrossfireModule.md)
         - [registerGlasses](system/registerGlasses.md)
+        - [registerExpoFormula](system/registerExpoFormula.md)
         - [registerSource](system/registerSource.md)
         - [registerSensor](system/registerSensor.md)
         - [registerTask](system/registerTask.md)

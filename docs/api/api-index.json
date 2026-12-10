@@ -1050,6 +1050,13 @@
   "url": "system/registerGlasses/"
  },
  {
+  "name": "system.registerExpoFormula",
+  "signature": "system.registerExpoFormula(name)",
+  "brief": "Register the expo formula of another brand, which can then be chosen in the model setup",
+  "since": "27.0.0",
+  "url": "system/registerExpoFormula/"
+ },
+ {
   "name": "system.registerSource",
   "signature": "system.registerSource(params)",
   "brief": "Register a Lua Source.",

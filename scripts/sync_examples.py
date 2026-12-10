@@ -27,6 +27,7 @@ DESCRIPTIONS = {
     "active-look": "Drive ActiveLook smart glasses (`glasses` namespace).",
     "bluetooth": "Scan and connect Bluetooth devices (`bluetooth` namespace).",
     "custom-sensor": "Create a telemetry sensor whose value is computed in Lua.",
+    "expo-formulas": "Offer the Spektrum, Graupner and Futaba expo formulas in the model setup (`system.registerExpoFormula()`).",
     "layout": "Register a custom screen layout (`system.registerLayout`).",
     "lazy-loading": "Keep startup RAM small by loading tool/widget code on first use.",
     "memstatus": "Background task that prints Lua and bitmap RAM every few seconds.",

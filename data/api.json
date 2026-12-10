@@ -9201,6 +9201,27 @@
           "notes": []
         },
         {
+          "name": "registerExpoFormula",
+          "kind": "function",
+          "anchor": "a59334bd12ff11cf579f358fe1d958eac",
+          "brief": "Register the expo formula of another brand, which can then be chosen in the model setup",
+          "description": "The Ethos formula (the same as Jeti) is always available and is the default one. Once a formula is registered, the model setup shows the \"Expo formula\" choice. The formula chosen in a model is used by all its expos (inputs, mixes and curves); a model keeps its formula, even when no script registers it anymore.\n\n- \"Spektrum\": a positive expo softens the center\n- \"Graupner\": a positive expo softens the center\n- \"Futaba\": a negative expo softens the center (Futaba -40% = Ethos +40%). Above +50%, the curve is not monotonic near the end points and can go above 100%",
+          "since": "27.0.0",
+          "params": [
+            {
+              "type": "string",
+              "optional": false,
+              "description": "The formula name: \"Spektrum\", \"Graupner\" or \"Futaba\" (case insensitive). \"Ethos\" is accepted and does nothing",
+              "name": "name"
+            }
+          ],
+          "returns": "",
+          "examples": [
+            "local function init()\n  system.registerExpoFormula(\"Spektrum\")\nend"
+          ],
+          "notes": []
+        },
+        {
           "name": "registerSource",
           "kind": "function",
           "anchor": "af61c18136a4d1cf03dc550361b3e5191",
