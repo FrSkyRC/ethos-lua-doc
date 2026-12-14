@@ -92,6 +92,8 @@ Used with `system.getSource({category=...})` and `Source:category()`.
 | <span id="category-gyro-switch"></span>`CATEGORY_GYRO_SWITCH` | Gyro Switches Category |
 | <span id="category-trainer"></span>`CATEGORY_TRAINER` | Trainer Channels Category, see Model / Trainer screen for details |
 | <span id="category-flight"></span>`CATEGORY_FLIGHT` | Flight Values Category |
+| <span id="category-var"></span>`CATEGORY_VAR` | Vars Category |
+| <span id="category-direction"></span>`CATEGORY_DIRECTION` | Directions Category |
 | <span id="category-flight-value"></span>`CATEGORY_FLIGHT_VALUE` | Flight Values Category (deprecated) |
 | <span id="category-timer"></span>`CATEGORY_TIMER` | Timers Category, see Model / Timers screen for details |
 | <span id="category-telemetry-sensor"></span>`CATEGORY_TELEMETRY_SENSOR` | Telemetry sensors Category, see Model / Telemetry screen for details |
@@ -294,6 +296,8 @@ Used with `model.createSensor()`.
 | <span id="func-positive"></span>`FUNC_POSITIVE` | Function curve: f > 0 |
 | <span id="func-negative"></span>`FUNC_NEGATIVE` | Function curve: f < 0 |
 | <span id="func-abs"></span>`FUNC_ABS` | Function curve: &#124;f&#124; |
+| <span id="internal-module"></span>`INTERNAL_MODULE` | Internal module |
+| <span id="external-module"></span>`EXTERNAL_MODULE` | External module |
 | <span id="undefined-value"></span>`UNDEFINED_VALUE` | Used in sport.getSensor() filters |
 
 ## Legacy / deprecated

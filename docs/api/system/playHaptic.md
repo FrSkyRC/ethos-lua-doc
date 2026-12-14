@@ -50,7 +50,7 @@ system.playHaptic("- . -") -- Bzzz Bz Bzzz
     end
     ```
 
-    <small>[src/rfsuite/tasks/audio_events.lua:232](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/tasks/audio_events.lua#L232-L234)</small>
+    <small>[src/rfsuite/tasks/audio_events.lua:255](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/tasks/audio_events.lua#L255-L257)</small>
 
 === "Example 2"
 
@@ -63,4 +63,4 @@ system.playHaptic("- . -") -- Bzzz Bz Bzzz
     end
     ```
 
-    <small>[src/wfsuite/app/header.lua:174](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/app/header.lua#L174-L179)</small>
+    <small>[src/wfsuite/app/header.lua:192](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/b433ae204d6e2b7fa9e146f982e86e174aa7817c/src/wfsuite/app/header.lua#L192-L197)</small>

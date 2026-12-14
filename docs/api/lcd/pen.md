@@ -61,4 +61,4 @@ lcd.pen(PEN_SOLID)                            -- back to solid for the rest
     lcd.pen(pen or SOLID)
     ```
 
-    <small>[src/rfsuite/app/pages/logs.lua:222](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/logs.lua#L222-L223)</small>
+    <small>[src/rfsuite/app/pages/logs.lua:193](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/app/pages/logs.lua#L193-L194)</small>

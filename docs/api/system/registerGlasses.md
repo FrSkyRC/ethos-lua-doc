@@ -31,3 +31,18 @@ local function init()
   system.registerGlasses()
 end
 ```
+
+## Real-world usage
+
+<div class="api-usage">Called 2 times across 2 open-source Ethos Lua projects. A few short excerpts:</div>
+
+=== "Example 1"
+
+    ```lua
+    if not glassesRegistrationDone and type(system.registerGlasses) == "function" then
+      local ok, enabled = pcall(requireModule("lib/settings_store.lua").startupGlassesEnabled)
+      if ok then
+        if enabled then system.registerGlasses() end
+    ```
+
+    <small>[src/rfsuite/main.lua:127](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/main.lua#L127-L130)</small>

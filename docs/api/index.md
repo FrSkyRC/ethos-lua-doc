@@ -8,7 +8,7 @@ title: API reference
 
 # API reference
 
-<div class="api-source">Generated from <code>lua-doc.zip</code> (nightly26, fetched 2026-10-09, sha256 <code>42165986832d</code>).</div>
+<div class="api-source">Generated from <code>lua-doc.zip</code> (26.2.1, fetched 2026-12-14, sha256 <code>61beff8d0cdc</code>).</div>
 
 ## Namespaces
 
@@ -20,14 +20,14 @@ Global tables of functions, called with a dot: `lcd.drawText(...)`.
 | [`crsf`](crsf/index.md) | 1 | 1.6.0 |
 | [`form`](form/index.md) | 32 | 1.1.0 |
 | [`glasses`](glasses/index.md) | 4 | 26.1.0 |
-| [`lcd`](lcd/index.md) | 37 | 1.1.0 |
+| [`lcd`](lcd/index.md) | 38 | 1.1.0 |
 | [`model`](model/index.md) | 16 | 1.1.0 |
 | [`multimodule`](multimodule/index.md) | 1 | 1.6.0 |
 | [`serial`](serial/index.md) | 1 | 1.1.0 |
 | [`simulator`](simulator/index.md) | 25 | 1.5.0 |
 | [`sport`](sport/index.md) | 1 | 1.1.0 |
 | [`storage`](storage/index.md) | 2 | 1.1.0 |
-| [`system`](system/index.md) | 40 | 1.1.0 |
+| [`system`](system/index.md) | 39 | 1.1.0 |
 
 ## Objects
 
@@ -56,11 +56,11 @@ Values returned by API calls, with methods called using a colon: `source:value()
 | [`TimeEditLib`](objects/TimeEditLib/index.md) | 1 |  |
 | [`Timer`](objects/Timer/index.md) | 15 |  |
 
-Handle types with no methods of their own (passed between calls): `Dialog`, `FormLine`, `LuaBitmapBase`, `LuaButton`, `LuaCrsfSensor`, `LuaFunctionRef`, `LuaMultimoduleSensor`, `WaitDialog`.
+Handle types with no methods of their own (passed between calls): `Dialog`, `FormLine`, `LuaBitmapBase`, `LuaCrsfSensor`, `LuaFunctionRef`, `LuaMultimoduleSensor`, `WaitDialog`.
 
 ## Constants
 
-[205 global constants](constants.md): fonts, theme colors, source categories, units, events and more.
+[209 global constants](constants.md): fonts, theme colors, source categories, units, events and more.
 
 ## Most used
 
@@ -68,24 +68,24 @@ The calls that real scripts use most, counted across the open-source projects li
 
 | Function | Calls | Projects |
 | --- | --- | --- |
-| [`form.addLine()`](form/addLine.md) | 667 | 11 |
-| [`lcd.RGB()`](lcd/RGB.md) | 637 | 11 |
-| [`lcd.color()`](lcd/color.md) | 601 | 11 |
-| [`lcd.drawText()`](lcd/drawText.md) | 409 | 13 |
-| [`lcd.drawFilledRectangle()`](lcd/drawFilledRectangle.md) | 354 | 12 |
-| [`lcd.font()`](lcd/font.md) | 323 | 11 |
-| [`lcd.getTextSize()`](lcd/getTextSize.md) | 259 | 10 |
-| [`lcd.loadMask()`](lcd/loadMask.md) | 252 | 6 |
-| [`lcd.getWindowSize()`](lcd/getWindowSize.md) | 231 | 13 |
-| [`form.addNumberField()`](form/addNumberField.md) | 229 | 6 |
-| [`form.clear()`](form/clear.md) | 227 | 9 |
-| [`form.addStaticText()`](form/addStaticText.md) | 219 | 10 |
-| [`form.addChoiceField()`](form/addChoiceField.md) | 188 | 9 |
-| [`lcd.invalidate()`](lcd/invalidate.md) | 153 | 13 |
-| [`lcd.drawLine()`](lcd/drawLine.md) | 133 | 9 |
+| [`lcd.color()`](lcd/color.md) | 796 | 11 |
+| [`form.addLine()`](form/addLine.md) | 671 | 11 |
+| [`lcd.RGB()`](lcd/RGB.md) | 651 | 11 |
+| [`lcd.drawText()`](lcd/drawText.md) | 503 | 13 |
+| [`lcd.drawFilledRectangle()`](lcd/drawFilledRectangle.md) | 427 | 11 |
+| [`lcd.font()`](lcd/font.md) | 416 | 10 |
+| [`lcd.getTextSize()`](lcd/getTextSize.md) | 363 | 10 |
+| [`lcd.loadMask()`](lcd/loadMask.md) | 270 | 6 |
+| [`lcd.getWindowSize()`](lcd/getWindowSize.md) | 268 | 13 |
+| [`form.addNumberField()`](form/addNumberField.md) | 234 | 6 |
+| [`form.clear()`](form/clear.md) | 231 | 9 |
+| [`form.addStaticText()`](form/addStaticText.md) | 227 | 10 |
+| [`form.addChoiceField()`](form/addChoiceField.md) | 196 | 9 |
+| [`lcd.invalidate()`](lcd/invalidate.md) | 161 | 13 |
+| [`form.openDialog()`](form/openDialog.md) | 160 | 6 |
 
 ## What's new
 
-Added in **27.0.0**:
+Added in **26.2.1**:
 
-- [`system.registerExpoFormula()`](system/registerExpoFormula.md): Register the expo formula of another brand, which can then be chosen in the model setup
+- [`simulator.setRfMode()`](simulator/setRfMode.md): Set the RF mode, as chosen in the "RF mode" menu when the radio is powered on with PAGE pressed.

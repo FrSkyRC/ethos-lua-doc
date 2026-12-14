@@ -329,6 +329,13 @@
   "url": "lcd/font/"
  },
  {
+  "name": "lcd.antialias",
+  "signature": "local antialias = lcd.antialias(antialias)",
+  "brief": "Get / Set the current antialiasing setting.",
+  "since": "1.1.0",
+  "url": "lcd/antialias/"
+ },
+ {
   "name": "lcd.pen",
   "signature": "local pen = lcd.pen(pen)",
   "brief": "Get / Set the current pen style.",
@@ -674,7 +681,7 @@
  {
   "name": "simulator.swipe",
   "signature": "simulator.swipe(x1, y1, x2, y2)",
-  "brief": "Simulate a finger slide on the touchscreen",
+  "brief": "Simulate a finger slide on the touchscreen.",
   "since": "26.2.0",
   "url": "simulator/swipe/"
  },
@@ -716,7 +723,7 @@
  {
   "name": "simulator.pressKey",
   "signature": "simulator.pressKey(key[, duration])",
-  "brief": "Simulate a key press, by its index (see simulator.press() to press it by its name).",
+  "brief": "Simulate a key press, by its index (see simulator.press() to press it by its name)",
   "since": "1.5.0",
   "url": "simulator/pressKey/"
  },
@@ -982,7 +989,7 @@
  {
   "name": "system.registerWizardPage",
   "signature": "system.registerWizardPage(params)",
-  "brief": "Register a page in the model wizard",
+  "brief": "Register a page in the model wizard.",
   "since": "1.6.5",
   "url": "system/registerWizardPage/"
  },
@@ -1048,13 +1055,6 @@
   "brief": "Register the ActiveLook glasses support (shows the Model / Glasses page)",
   "since": "26.2.0",
   "url": "system/registerGlasses/"
- },
- {
-  "name": "system.registerExpoFormula",
-  "signature": "system.registerExpoFormula(name)",
-  "brief": "Register the expo formula of another brand, which can then be chosen in the model setup",
-  "since": "27.0.0",
-  "url": "system/registerExpoFormula/"
  },
  {
   "name": "system.registerSource",

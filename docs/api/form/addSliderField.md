@@ -60,7 +60,7 @@ form.addSliderField(line, nil, 0, 100, function() return value end, function(new
     end)
     ```
 
-    <small>[src/rfsuite/app/pages/logs.lua:540](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/logs.lua#L540-L544)</small>
+    <small>[src/rfsuite/app/pages/logs.lua:517](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/app/pages/logs.lua#L517-L521)</small>
 
 === "Example 3"
 
