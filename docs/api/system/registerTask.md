@@ -90,7 +90,7 @@ return {init=init}
     end
     ```
 
-    <small>[src/wfsuite/tasks/background.lua:415](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/tasks/background.lua#L415-L423)</small>
+    <small>[src/wfsuite/tasks/background.lua:512](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/b433ae204d6e2b7fa9e146f982e86e174aa7817c/src/wfsuite/tasks/background.lua#L512-L520)</small>
 
 === "Example 2"
 
@@ -106,7 +106,7 @@ return {init=init}
     end
     ```
 
-    <small>[src/rfsuite/tasks/background.lua:208](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/tasks/background.lua#L208-L216)</small>
+    <small>[src/rfsuite/tasks/background.lua:311](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/tasks/background.lua#L311-L319)</small>
 
 === "Example 3"
 

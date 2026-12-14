@@ -59,4 +59,4 @@ Masks are single-channel images, cheaper than full-color bitmaps and recolorable
     lcd.drawMask(math.floor(bx + (bw - iconSize) / 2 + 0.5), math.floor(iconY + 0.5), mask)
     ```
 
-    <small>[src/rfsuite/widgets/dashboard.lua:602](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard.lua#L602-L605)</small>
+    <small>[src/rfsuite/widgets/dashboard.lua:680](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/widgets/dashboard.lua#L680-L683)</small>

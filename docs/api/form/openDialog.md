@@ -70,9 +70,17 @@ local dialog = form.openDialog({
 
 ## Real-world usage
 
-<div class="api-usage">Called 120 times across 6 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 160 times across 6 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
+
+    ```lua
+    handle = form.openDialog(args)
+    ```
+
+    <small>[src/rfsuite/app/page_runtime.lua:562](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/app/page_runtime.lua#L562-L562)</small>
+
+=== "Example 2"
 
     ```lua
     form.openDialog({width = nil, title = "@i18n(app.modules.profile_select.save_settings)@", message = "@i18n(app.modules.profile_select.save_prompt_local)@", buttons = buttons, wakeup = function() end, paint = function() end, options = TEXT_LEFT})
@@ -80,7 +88,7 @@ local dialog = form.openDialog({
 
     <small>[src/dashx/app/lib/ui.lua:765](https://github.com/robthomson/dashx-ethos/blob/6dcae492715da80d210cb4c6b16c3881c9791e2a/src/dashx/app/lib/ui.lua#L765-L765)</small>
 
-=== "Example 2"
+=== "Example 3"
 
     ```lua
     if form and form.openDialog then
@@ -89,13 +97,3 @@ local dialog = form.openDialog({
     ```
 
     <small>[src/rfsuite/app/app.lua:1066](https://github.com/robthomson/ethos-app-framework/blob/fdfd6e70f8f2865a2742102e009b791ae18e3ca9/src/rfsuite/app/app.lua#L1066-L1068)</small>
-
-=== "Example 3"
-
-    ```lua
-    Dialog.openDialog = function (dialogParams)
-      Dialog.dialog = form.openDialog(dialogParams)
-    end
-    ```
-
-    <small>[lua/frsky/RB25_S/stab/common.lua:46](https://github.com/FrSkyRC/ETHOS-Feedback-Community/blob/7cab00b5ee95e761965c58ddec2d2b113fedde64/lua/frsky/RB25_S/stab/common.lua#L46-L48)</small>

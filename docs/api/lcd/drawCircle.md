@@ -30,7 +30,7 @@ Nothing.
 
 ## Real-world usage
 
-<div class="api-usage">Called 26 times across 7 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 37 times across 7 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -38,7 +38,7 @@ Nothing.
     lcd.drawCircle(cx, cy, outer)
     ```
 
-    <small>[src/rfsuite/widgets/dashboard/context.lua:2208](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard/context.lua#L2208-L2208)</small>
+    <small>[src/rfsuite/widgets/dashboard/context.lua:1934](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/widgets/dashboard/context.lua#L1934-L1934)</small>
 
 === "Example 2"
 

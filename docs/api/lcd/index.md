@@ -21,6 +21,7 @@ title: lcd namespace
 | [`darkMode()`](darkMode.md) | Return true if the dark mode is enable (deprecated) *(deprecated)* | 1.5.3 |
 | [`focusStyle()`](focusStyle.md) | Return the focus style. | 26.1.0 |
 | [`font()`](font.md) | Get / Set the current font. | 1.1.0 |
+| [`antialias()`](antialias.md) | Get / Set the current antialiasing setting. | 1.1.0 |
 | [`pen()`](pen.md) | Get / Set the current pen style. | 1.1.0 |
 | [`drawPoint()`](drawPoint.md) | Draw a point at given coordinates. | 1.1.0 |
 | [`drawLine()`](drawLine.md) | Draw a line. | 1.1.0 |

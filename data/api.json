@@ -39,7 +39,7 @@
           "kind": "function",
           "anchor": "abd7bbf7f4b80dcbd38711e99b9917493",
           "brief": "Return the rotated bitmap.",
-          "description": "",
+          "description": "The multiples of 90 degrees are exact, the other angles are interpolated unless lcd.antialias(false) was called",
           "since": "1.5.9",
           "params": [
             {
@@ -56,21 +56,22 @@
         {
           "name": "scale",
           "kind": "function",
-          "anchor": "scale_bitmap",
+          "anchor": "a2f9e819e1f44c9d6f1c4d92e392140b1",
           "brief": "Return the bitmap resized to the given dimensions.",
-          "description": "",
+          "description": "The pixels are interpolated (bilinear) unless lcd.antialias(false) was called, in that case the nearest pixel is used",
           "since": "26.2.0",
           "params": [
             {
               "type": "integer, in pixels",
               "optional": false,
-              "description": "If 0, the aspect ratio is preserved (height must be given)",
+              "description": ". If 0, the aspect ratio is preserved (height must be given)",
               "name": "width"
             },
             {
-              "type": "integer, in pixels",
+              "type": "optional integer, in pixels",
               "optional": true,
-              "description": "If 0 or omitted, the aspect ratio is preserved",
+              "description": ". If 0 or omitted, the aspect ratio is preserved",
+              "default": "0",
               "name": "height"
             }
           ],
@@ -1097,16 +1098,6 @@
       "members": []
     },
     {
-      "name": "LuaButton",
-      "kind": "class",
-      "file": "classLuaButton.html",
-      "since": "",
-      "description": "",
-      "examples": [],
-      "bases": [],
-      "members": []
-    },
-    {
       "name": "LuaCrsfSensor",
       "kind": "class",
       "file": "classLuaCrsfSensor.html",
@@ -2115,7 +2106,7 @@
           "kind": "function",
           "anchor": "a1518d092d315d8c3384575995568fcd9",
           "brief": "Return the source value / Set the source value on Lua sources / Vars / Telemetry sensors.",
-          "description": "The value of a Var is not rounded (100.0 for 100%). It can only be set when the Var value is a constant (not a source).",
+          "description": "",
           "since": "1.1.0",
           "params": [
             {
@@ -3534,6 +3525,30 @@
           "notes": []
         },
         {
+          "name": "CATEGORY_VAR",
+          "kind": "constant",
+          "anchor": "a64c68c009ffc27a7b81084ce4250b96e",
+          "brief": "Vars Category",
+          "description": "",
+          "since": "",
+          "params": [],
+          "returns": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "name": "CATEGORY_DIRECTION",
+          "kind": "constant",
+          "anchor": "ae56b67dbc5cebcfb5f500cbd78fed62a",
+          "brief": "Directions Category",
+          "description": "",
+          "since": "",
+          "params": [],
+          "returns": "",
+          "examples": [],
+          "notes": []
+        },
+        {
           "name": "CATEGORY_FLIGHT_VALUE",
           "kind": "constant",
           "anchor": "af746207e68ccbd0077b92fdcc53da80c",
@@ -4558,6 +4573,30 @@
           "kind": "constant",
           "anchor": "a237465ea6774660b38e5bb5ee55aef0c",
           "brief": "Sensor Discover Event Category",
+          "description": "",
+          "since": "",
+          "params": [],
+          "returns": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "name": "INTERNAL_MODULE",
+          "kind": "constant",
+          "anchor": "ae5f05762ab2d86c46e146cf2af6beaa4",
+          "brief": "Internal module",
+          "description": "",
+          "since": "",
+          "params": [],
+          "returns": "",
+          "examples": [],
+          "notes": []
+        },
+        {
+          "name": "EXTERNAL_MODULE",
+          "kind": "constant",
+          "anchor": "a193abd276a94e61e072c9952b560fa37",
+          "brief": "External module",
           "description": "",
           "since": "",
           "params": [],
@@ -5934,7 +5973,7 @@
         {
           "name": "addModelChoice",
           "kind": "function",
-          "anchor": "a9edac97a12cad56cc2e9e006c96ebfc5",
+          "anchor": "a1965e0e588402a345d1f39f90e50a39c",
           "brief": "Add a model choice field to the current form, it opens the models list on press.",
           "description": "",
           "since": "26.2.0",
@@ -6797,6 +6836,25 @@
           "notes": []
         },
         {
+          "name": "antialias",
+          "kind": "function",
+          "anchor": "a52ca7ab168114ab8fbfbdd9d420d2756",
+          "brief": "Get / Set the current antialiasing setting.",
+          "description": "",
+          "since": "1.1.0",
+          "params": [
+            {
+              "type": "boolean",
+              "optional": false,
+              "description": "true to enable antialiasing, false to disable",
+              "name": "antialias"
+            }
+          ],
+          "returns": "antialias (boolean)",
+          "examples": [],
+          "notes": []
+        },
+        {
           "name": "pen",
           "kind": "function",
           "anchor": "a677f8b6a2def136aaef03da17ca1ff23",
@@ -7284,7 +7342,7 @@
           "kind": "function",
           "anchor": "a6b02a7d0d8fc7994a0eeefc3b9e76c06",
           "brief": "Load a bitmap from a file. Allowed formats are BMP / JPG / PNG. Transparency is supported, but it will use more resources.",
-          "description": "Accepted image formats:\n\n- **BMP** (the file extension must be `.bmp`): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA, transparency supported), 4-bit/pixel grayscale (16-level palette). Not supported: 1-bit, 8-bit (paletted), 24-bit and compressed (RLE) BMP.\n- **PNG**: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced). Transparency (alpha channel) is supported.\n- **JPEG**: baseline and progressive (no transparency). Not supported: arithmetic coding, 12-bit and lossless JPEG.\n\nAny other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported and loading fails. A file whose extension is not `.bmp` is detected by its content (PNG or JPEG). Dimensions are limited to 65535 pixels, and the bitmap must fit in the RAM available for Lua bitmaps.",
+          "description": "Exhaustive list of accepted image formats:\n\n- BMP (file extension must be \".bmp\"): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA, transparency supported), 4-bit/pixel grayscale (16 levels palette). Not supported: 1-bit, 8-bit (paletted) and 24-bit BMP, compressed (RLE) BMP\n- PNG: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced). Transparency (alpha channel) is supported\n- JPEG: baseline and progressive (no transparency). Not supported: arithmetic coding, 12-bit, lossless JPEG\n\nAny other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported, and loading fails. Files whose extension is not \".bmp\" are detected by content (PNG or JPEG). Image dimensions are limited to 65535 pixels, and the bitmap must fit in the RAM available for Lua bitmaps",
           "since": "1.1.0",
           "params": [
             {
@@ -7310,7 +7368,7 @@
           "kind": "function",
           "anchor": "a5886a24280fe651722ce72a4fac0d0f9",
           "brief": "Load a mask from a file. Allowed formats are BMP / JPG / PNG, 8-bit/color, RGB.",
-          "description": "Accepted image formats:\n\n- **BMP** (the file extension must be `.bmp`): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA), 4-bit/pixel grayscale (16-level palette). Not supported: 1-bit, 8-bit (paletted), 24-bit and compressed (RLE) BMP.\n- **PNG**: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced).\n- **JPEG**: baseline and progressive. Not supported: arithmetic coding, 12-bit and lossless JPEG.\n\nAny other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported and loading fails. A file whose extension is not `.bmp` is detected by its content (PNG or JPEG). Dimensions are limited to 65535 pixels, and the mask must fit in the RAM available for Lua bitmaps.",
+          "description": "Exhaustive list of accepted image formats (same as lcd.loadBitmap()):\n\n- BMP (file extension must be \".bmp\"): 16-bit/pixel (RGB565), 32-bit/pixel (BGRA), 4-bit/pixel grayscale (16 levels palette). Not supported: 1-bit, 8-bit (paletted) and 24-bit BMP, compressed (RLE) BMP\n- PNG: all standard variants (grayscale, grayscale + alpha, RGB, RGB + alpha, paletted, 8 or 16 bits per channel, interlaced)\n- JPEG: baseline and progressive. Not supported: arithmetic coding, 12-bit, lossless JPEG\n\nAny other format (GIF, TIFF, WebP, SVG, PSD, ...) is not supported, and loading fails. Files whose extension is not \".bmp\" are detected by content (PNG or JPEG). Image dimensions are limited to 65535 pixels, and the mask must fit in the RAM available for Lua bitmaps",
           "since": "1.1.0",
           "params": [
             {
@@ -8071,7 +8129,7 @@
           "name": "swipe",
           "kind": "function",
           "anchor": "a4b81b493c7d43a9b65f434b1526ac42f",
-          "brief": "Simulate a finger slide on the touchscreen",
+          "brief": "Simulate a finger slide on the touchscreen.",
           "description": "",
           "since": "26.2.0",
           "params": [
@@ -8198,7 +8256,7 @@
           "name": "pressKey",
           "kind": "function",
           "anchor": "a22e86df688e80a01d21670c666330b12",
-          "brief": "Simulate a key press, by its index (see simulator.press() to press it by its name).",
+          "brief": "Simulate a key press, by its index (see simulator.press() to press it by its name)",
           "description": "",
           "since": "1.5.0",
           "params": [
@@ -9012,7 +9070,7 @@
           "name": "registerWizardPage",
           "kind": "function",
           "anchor": "ae2e7b3d3911a7bcf601712ec5a81f10a",
-          "brief": "Register a page in the model wizard",
+          "brief": "Register a page in the model wizard.",
           "description": "",
           "since": "1.6.5",
           "params": [
@@ -9201,27 +9259,6 @@
           "notes": []
         },
         {
-          "name": "registerExpoFormula",
-          "kind": "function",
-          "anchor": "a59334bd12ff11cf579f358fe1d958eac",
-          "brief": "Register the expo formula of another brand, which can then be chosen in the model setup",
-          "description": "The Ethos formula (the same as Jeti) is always available and is the default one. Once a formula is registered, the model setup shows the \"Expo formula\" choice. The formula chosen in a model is used by all its expos (inputs, mixes and curves); a model keeps its formula, even when no script registers it anymore.\n\n- \"Spektrum\": a positive expo softens the center\n- \"Graupner\": a positive expo softens the center\n- \"Futaba\": a negative expo softens the center (Futaba -40% = Ethos +40%). Above +50%, the curve is not monotonic near the end points and can go above 100%",
-          "since": "27.0.0",
-          "params": [
-            {
-              "type": "string",
-              "optional": false,
-              "description": "The formula name: \"Spektrum\", \"Graupner\" or \"Futaba\" (case insensitive). \"Ethos\" is accepted and does nothing",
-              "name": "name"
-            }
-          ],
-          "returns": "",
-          "examples": [
-            "local function init()\n  system.registerExpoFormula(\"Spektrum\")\nend"
-          ],
-          "notes": []
-        },
-        {
           "name": "registerSource",
           "kind": "function",
           "anchor": "af61c18136a4d1cf03dc550361b3e5191",
@@ -9253,13 +9290,13 @@
             {
               "type": "",
               "optional": false,
-              "description": "table with elements:\n\n- `manufacturer` (string, optional, 15 chars max): when the definitions of several manufacturers match the same appId, the sensors Discover asks the user which one to use, in a menu showing \"manufacturer - name\". The characteristics of the definition (unit, decimals, limits) are saved with the sensor in the model, which then doesn't need this script anymore\n- `appIdStart` (integer): first S.Port appId this definition matches\n- `appIdEnd` (integer, optional): last S.Port appId this definition matches (defaults to `appIdStart`, ie a single appId)\n- `name` (string or function): sensor name, or a function called with the sensor's appId and returning its name\n- `unit` (integer, optional): sensor unit (UNIT_* constant, defaults to UNIT_NONE)\n- `decimals` (integer, optional): number of decimals (defaults to 0)\n- `min` (number, optional): protocol minimum value, in display units (eg 100.0 with 1 decimal is stored as 1000)\n- `max` (number, optional): protocol maximum value, in display units\n- `userMin` (number, optional): user-editable minimum value, in display units (defaults to `min`)\n- `userMax` (number, optional): user-editable maximum value, in display units (defaults to `max`)\n- `onDiscover` (function, optional): handler called with the newly created sensor's source, when the sensors Discover creates it",
+              "description": "table with elements:\n\n- `manufacturer` (string, 15 chars max, not empty): when several definitions match the same appId (built-in FrSky ones included), the sensors Discover asks the user which one to use, in a menu showing \"manufacturer - name\". The characteristics of the definition (unit, decimals, limits) are saved with the sensor in the model, which then doesn't need this script anymore\n- `appIdStart` (integer): first S.Port appId this definition matches\n- `appIdEnd` (integer, optional): last S.Port appId this definition matches (defaults to `appIdStart`, ie a single appId)\n- `name` (string or function): sensor name, or a function called with the sensor's appId and returning its name\n- `unit` (integer, optional): sensor unit (UNIT_* constant, defaults to UNIT_NONE)\n- `decimals` (integer, optional): number of decimals (defaults to 0)\n- `min` (number, optional): protocol minimum value, in display units (eg 100.0 with 1 decimal is stored as 1000)\n- `max` (number, optional): protocol maximum value, in display units\n- `userMin` (number, optional): user-editable minimum value, in display units (defaults to `min`)\n- `userMax` (number, optional): user-editable maximum value, in display units (defaults to `max`)\n- `onDiscover` (function, optional): handler called with the newly created sensor's source, when the sensors Discover creates it",
               "name": "params"
             }
           ],
           "returns": "",
           "examples": [
-            "system.registerSensor({appIdStart=0x5150, appIdEnd=0x515F, name=\"My sensor\", unit=UNIT_VOLT, decimals=2, min=0, max=42.0})\n\nlocal function cellName(appId)\n  return \"Cell \" .. (appId - 0x5160 + 1)\nend\nsystem.registerSensor({appIdStart=0x5160, appIdEnd=0x516B, name=cellName, unit=UNIT_VOLT, decimals=2})\n\n-- another manufacturer uses 0x5150 too: the Discover will ask which sensor it is\nsystem.registerSensor({manufacturer=\"ACME\", appIdStart=0x5150, name=\"ACME current\", unit=UNIT_AMPERE, decimals=1})"
+            "system.registerSensor({manufacturer=\"ACME\", appIdStart=0x5150, appIdEnd=0x515F, name=\"My sensor\", unit=UNIT_VOLT, decimals=2, min=0, max=42.0})\n\nlocal function cellName(appId)\n  return \"Cell \" .. (appId - 0x5160 + 1)\nend\nsystem.registerSensor({manufacturer=\"ACME\", appIdStart=0x5160, appIdEnd=0x516B, name=cellName, unit=UNIT_VOLT, decimals=2})\n\n-- another manufacturer uses 0x5150 too: the Discover will ask which sensor it is\nsystem.registerSensor({manufacturer=\"Other\", appIdStart=0x5150, name=\"Current\", unit=UNIT_AMPERE, decimals=1})"
           ],
           "notes": []
         },
@@ -9467,9 +9504,9 @@
     }
   ],
   "source": {
-    "url": "https://github.com/FrSkyRC/ETHOS-Feedback-Community/releases/download/nightly26/lua-doc.zip",
-    "release": "nightly26",
-    "sha256": "42165986832dca0a0f8807e1e750769e3f7ef4612055a6322e6596cb515be5d8",
-    "fetched": "2026-10-09"
+    "url": "https://github.com/FrSkyRC/ETHOS-Feedback-Community/releases/download/26.2.1/lua-doc.zip",
+    "release": "26.2.1",
+    "sha256": "61beff8d0cdc4371dbfc510b5279a3a57331906326590da9906ef415525f0fe9",
+    "fetched": "2026-12-14"
   }
 }

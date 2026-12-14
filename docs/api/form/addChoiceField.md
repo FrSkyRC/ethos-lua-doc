@@ -43,7 +43,7 @@ form.addChoiceField(line, nil, values, function() return value end, function(new
 
 ## Real-world usage
 
-<div class="api-usage">Called 188 times across 9 open-source Ethos Lua projects. A few short excerpts:</div>
+<div class="api-usage">Called 196 times across 9 open-source Ethos Lua projects. A few short excerpts:</div>
 
 === "Example 1"
 
@@ -51,7 +51,7 @@ form.addChoiceField(line, nil, values, function() return value end, function(new
     form.addChoiceField(axisLine, nil, AXES, function() return AXES[selected][2] end, onAxis)
     ```
 
-    <small>[src/rfsuite/app/pages/tune_advisor.lua:637](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/app/pages/tune_advisor.lua#L637-L637)</small>
+    <small>[src/rfsuite/app/pages/tune_advisor.lua:1351](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/app/pages/tune_advisor.lua#L1351-L1351)</small>
 
 === "Example 2"
 
@@ -62,7 +62,7 @@ form.addChoiceField(line, nil, values, function() return value end, function(new
       field = form.addChoiceField(line, slot, spec.choices, access.get, access.setWithDirty)
     ```
 
-    <small>[src/wfsuite/app/field_layout.lua:408](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/app/field_layout.lua#L408-L411)</small>
+    <small>[src/wfsuite/app/field_layout.lua:408](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/b433ae204d6e2b7fa9e146f982e86e174aa7817c/src/wfsuite/app/field_layout.lua#L408-L411)</small>
 
 === "Example 3"
 

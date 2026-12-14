@@ -37,7 +37,7 @@ bitmap (string)
         local bm = model.bitmap()
     ```
 
-    <small>[src/rfsuite/widgets/dashboard/objects/image/model.lua:137](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard/objects/image/model.lua#L137-L138)</small>
+    <small>[src/rfsuite/widgets/dashboard/objects/image/model.lua:137](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/widgets/dashboard/objects/image/model.lua#L137-L138)</small>
 
 === "Example 2"
 
@@ -52,4 +52,4 @@ bitmap (string)
     end
     ```
 
-    <small>[src/wfsuite/widgets/dashboard/objects/image/model.lua:163](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/0a7b1c61ad582033adebbe65183702650d4e377a/src/wfsuite/widgets/dashboard/objects/image/model.lua#L163-L170)</small>
+    <small>[src/wfsuite/widgets/dashboard/objects/image/model.lua:163](https://github.com/WingFlight/wingflight-lua-ethos-suite/blob/b433ae204d6e2b7fa9e146f982e86e174aa7817c/src/wfsuite/widgets/dashboard/objects/image/model.lua#L163-L170)</small>

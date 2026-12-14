@@ -16,8 +16,6 @@ Return the source value / Set the source value on Lua sources / Vars / Telemetry
 local value = source:value([options])
 ```
 
-The value of a Var is not rounded (100.0 for 100%). It can only be set when the Var value is a constant (not a source).
-
 ## Parameters
 
 | Name | Type | Required | Description |

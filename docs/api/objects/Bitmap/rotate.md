@@ -16,6 +16,8 @@ Return the rotated bitmap.
 bitmap:rotate(angle)
 ```
 
+The multiples of 90 degrees are exact, the other angles are interpolated unless lcd.antialias(false) was called
+
 ## Parameters
 
 | Name | Type | Required | Description |

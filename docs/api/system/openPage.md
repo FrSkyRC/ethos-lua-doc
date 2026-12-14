@@ -65,4 +65,4 @@ system.openPage({sensor=0}) -- Sensor 1 configuration
     end
     ```
 
-    <small>[src/rfsuite/widgets/dashboard.lua:1284](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/53c7e819afe6293cb7623b5972e4a4d276a90ad1/src/rfsuite/widgets/dashboard.lua#L1284-L1290)</small>
+    <small>[src/rfsuite/widgets/dashboard.lua:1509](https://github.com/rotorflight/rotorflight-lua-ethos-suite/blob/e28c6f33a9d1606db1cdb88ad4531ade69095516/src/rfsuite/widgets/dashboard.lua#L1509-L1515)</small>
